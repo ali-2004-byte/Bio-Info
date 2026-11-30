@@ -1,0 +1,166 @@
+source,gdc_release,file_id,file_name,md5,usage,access
+Clinical case metadata from /cases,46.0,,cases.json,,used,open
+Tumour RNA manifest,46.0,0052ae83-7ae5-470a-a125-5cd94a9fa9e9,a6a6b9c6-9db7-42b3-a09f-770b7e126fbb.rna_seq.augmented_star_gene_counts.tsv,3965545354a18beca3a6159f16b254fe,manifest_only,open
+Tumour RNA manifest,46.0,055fcce9-7448-4a16-ad18-d235dac7ce97,b95a1889-2ef5-4da3-b5e9-14b678c4d71a.rna_seq.augmented_star_gene_counts.tsv,e377ff197e805d9c7486d7285f9e12af,manifest_only,open
+Tumour RNA manifest,46.0,0b73f593-b6e8-4897-9b9b-f09e65e436b7,30a6ea89-8eda-47cf-b336-e070fcd08740.rna_seq.augmented_star_gene_counts.tsv,9717e87c21db6d45d57d5a02aa5b6b2e,manifest_only,open
+Tumour RNA manifest,46.0,0e9c2659-4131-4274-b0b4-3e191239f5f3,29000c50-6667-4281-a97a-5f02cb24a8f4.rna_seq.augmented_star_gene_counts.tsv,c212fbcd1096dfdda2d62f47fb9baec0,manifest_only,open
+Tumour RNA manifest,46.0,1098101e-1770-4055-ae41-d6c15e1c7b90,19853c82-c205-4af9-badd-82946eec14ad.rna_seq.augmented_star_gene_counts.tsv,53c7ca5b2ef9c8078a6174b9d92e48de,manifest_only,open
+Tumour RNA manifest,46.0,1c5de7db-7e05-4289-ace6-b59b6e2392e7,e0e9a0df-7052-4d42-b3fd-10ee23ceae62.rna_seq.augmented_star_gene_counts.tsv,d1837ef5ddfec327343cc413cc69aa86,manifest_only,open
+Tumour RNA manifest,46.0,1d7b2b60-11d7-4803-8c7f-45fc6ce45a25,ebf8d429-0437-4987-9bca-89e62910f168.rna_seq.augmented_star_gene_counts.tsv,46a9778d735f1b2ecce411b6ede1d919,manifest_only,open
+Tumour RNA manifest,46.0,27450388-ffc7-4812-b5b4-9819b0a74a0b,7b07706f-a1b4-4f18-a276-0822b578cc40.rna_seq.augmented_star_gene_counts.tsv,0647cf8783a26fa5ca57eaaefedc2b3c,manifest_only,open
+Tumour RNA manifest,46.0,2a9f6775-bb04-4262-9eb2-d64a8e027010,4564496a-31da-4537-abe0-5b3f2455ed13.rna_seq.augmented_star_gene_counts.tsv,cfbc230d887e8a78009a208db0c503c2,manifest_only,open
+Tumour RNA manifest,46.0,2f2cc9dc-1d0a-4302-b674-02d56c259ff3,8dc8ccd2-a842-4a48-a8db-007855733fc0.rna_seq.augmented_star_gene_counts.tsv,2f611c504c268ded62d5f6fb8ae9b629,manifest_only,open
+Tumour RNA manifest,46.0,2fa40914-d149-4f67-aa78-64723258314f,e0819bee-5642-4297-b6bb-70e41d54ee8c.rna_seq.augmented_star_gene_counts.tsv,1e1db517b57d7edb72b56e62f6522d52,manifest_only,open
+Tumour RNA manifest,46.0,3563bce2-6547-4081-883e-1e7e498c83be,59e8b7b7-5183-4655-aa5e-e4b5ba73eded.rna_seq.augmented_star_gene_counts.tsv,f31fdad9c9382c6c9983bfb59b11fb5e,manifest_only,open
+Tumour RNA manifest,46.0,3c0ce8a7-a730-4f1a-9e03-335b3e36849b,e2f47d3a-0e1a-47cb-a53f-697e2a3cb89b.rna_seq.augmented_star_gene_counts.tsv,809235e19457da6800281acc0056037e,manifest_only,open
+Tumour RNA manifest,46.0,3c421a7f-8bde-4b4b-90e5-cf0ea11274ab,fbd81adc-aa56-4cde-b1f2-e749e2cbf653.rna_seq.augmented_star_gene_counts.tsv,9ea84591cfd8c515b09154818d1f2d2d,manifest_only,open
+Tumour RNA manifest,46.0,3cd897bd-893e-4497-b9a5-56141816cff4,525e9185-ed15-403d-8987-93c50e4b89a1.rna_seq.augmented_star_gene_counts.tsv,aa703e7d855ef6d30195b729cdd1abbe,manifest_only,open
+Tumour RNA manifest,46.0,3ceb828a-3612-46e8-89c5-397cb20e5356,f1eb1ef7-fe25-4dd8-abed-9d9c298d72fb.rna_seq.augmented_star_gene_counts.tsv,c2c75dc4e39ae5732e10b50ab93bfd61,manifest_only,open
+Tumour RNA manifest,46.0,3d08a99f-46c1-4e06-a042-521a54ebbe1e,02f6c9d4-8296-4e00-9e78-4f4d8c942340.rna_seq.augmented_star_gene_counts.tsv,ac1df830521fd8fc154b3a640bed941c,manifest_only,open
+Tumour RNA manifest,46.0,43b8c3f7-2d0b-4020-807d-b7386825ecc0,c6acc762-3909-4cc0-91c7-f66bc3f0e667.rna_seq.augmented_star_gene_counts.tsv,3a3f0631a5920fc99affb4599220c8ff,manifest_only,open
+Tumour RNA manifest,46.0,47fc2fd2-84ce-49e2-8481-407d7a639042,ef11ddff-02bb-44e2-ab77-fadde20acd87.rna_seq.augmented_star_gene_counts.tsv,f374fb2cc687a42ba2c41ee20ceb0684,manifest_only,open
+Tumour RNA manifest,46.0,48d5fe32-37ca-4717-af64-1343a3561849,04ce9fac-b5f3-4830-935e-9d6ea74ee915.rna_seq.augmented_star_gene_counts.tsv,f414598e7397e797f9126497ee198b53,manifest_only,open
+Tumour RNA manifest,46.0,49453e81-56b8-43b7-b56f-6195038a1142,ed30ab10-5d65-4aeb-ba72-ec3e9b768cd3.rna_seq.augmented_star_gene_counts.tsv,48a773f9dc82c8e4558bd66038da6bea,manifest_only,open
+Tumour RNA manifest,46.0,4c2a4d47-67dd-4c12-8f3b-1c55eb6fd00e,c6bf25d8-abea-411f-bb80-6e6fefb82757.rna_seq.augmented_star_gene_counts.tsv,f895fefd4930b04b87c8e4ea8b1c598a,manifest_only,open
+Tumour RNA manifest,46.0,4f59681b-3811-4569-aa50-ed031f7e370a,afccc865-1d58-475d-b85c-0d7eca330b0e.rna_seq.augmented_star_gene_counts.tsv,394fd5a624e37263b39a63413b9e5442,manifest_only,open
+Tumour RNA manifest,46.0,503df94c-0048-4f7b-b957-3f8304be73f0,7d46888b-282b-4f43-a09a-ff44bd1af110.rna_seq.augmented_star_gene_counts.tsv,ad0274a89cab084d126ea5c05a86f59c,manifest_only,open
+Tumour RNA manifest,46.0,515aa64c-316b-497e-b877-7ab0c89a58bd,36f81494-52c4-49db-9dba-26a0c2de2e8e.rna_seq.augmented_star_gene_counts.tsv,3e6860b24df016fc9c652bfffa8cebed,manifest_only,open
+Tumour RNA manifest,46.0,576ad342-ce70-4c3c-b69d-8f1f5c4cd358,ee14c1ac-fa18-4be1-b836-a1274abafe28.rna_seq.augmented_star_gene_counts.tsv,03f28bf9185dd87e30a53a43b1d55010,manifest_only,open
+Tumour RNA manifest,46.0,5b99d571-43d2-4d26-9a3b-0a299a0ce048,60cc41cd-a0af-4cad-a4be-253781e2f0b8.rna_seq.augmented_star_gene_counts.tsv,8b62fcc48ef1b4143da81fe3b74cf6dd,manifest_only,open
+Tumour RNA manifest,46.0,5ddf8f4a-edd8-4b97-8d4d-76655d9018c5,59a0b90e-8b8b-41b8-95f0-d51961a94be5.rna_seq.augmented_star_gene_counts.tsv,26904b98fc550132996ccef4342a5cb3,manifest_only,open
+Tumour RNA manifest,46.0,64101504-305f-4c62-bc27-40493e3c9575,5541c1a3-e0e5-4ded-ae0a-687e87a7d708.rna_seq.augmented_star_gene_counts.tsv,c2d8a1280069d1ae4f6875d99bd94ce3,manifest_only,open
+Tumour RNA manifest,46.0,6c66987a-38f6-4125-8ac1-aa55921fcc26,f77f77e1-073c-4f6a-bc48-1ba165ecc024.rna_seq.augmented_star_gene_counts.tsv,350a2f170bf1813048d9831ce0acb2d1,manifest_only,open
+Tumour RNA manifest,46.0,6d0c282d-43d7-44fb-94e6-25771385e326,d4422306-b68c-4687-9131-02a60a2d4c42.rna_seq.augmented_star_gene_counts.tsv,552ee233c6cb65b341ebd50ae1236118,manifest_only,open
+Tumour RNA manifest,46.0,72db648d-0ff7-418b-b7bd-590eda282f74,f0395da6-5f12-4a35-8aa6-0b1b47a2acba.rna_seq.augmented_star_gene_counts.tsv,b7ee69b362188669c7924dabfb628b0d,manifest_only,open
+Tumour RNA manifest,46.0,7429ab01-a223-4be3-9b41-99100ea06d99,e860f314-beb1-4dfd-adb8-e188f13ca1c8.rna_seq.augmented_star_gene_counts.tsv,18faa9f923350f09f5f136d780c74582,manifest_only,open
+Tumour RNA manifest,46.0,76cc364e-8214-4a17-8083-9ea80e74c400,918be5f7-a963-406f-8ce4-0a3e528998e5.rna_seq.augmented_star_gene_counts.tsv,532a71a067f0e4104b824a67c52d0839,manifest_only,open
+Tumour RNA manifest,46.0,7cf36ebf-b16e-49ac-bcc4-b127b1f2a3da,3dde8e24-6a2b-49ab-b4df-c058f18a3851.rna_seq.augmented_star_gene_counts.tsv,589cd84827918fc45ee16368ada13790,manifest_only,open
+Tumour RNA manifest,46.0,7f827e47-e374-4c0e-8fec-b53018bfad03,f01d4b93-8aeb-4b87-a063-59d7b6057fba.rna_seq.augmented_star_gene_counts.tsv,a23de752384e55c3561f88e8ca95c827,manifest_only,open
+Tumour RNA manifest,46.0,84f2b69e-86e5-4bf6-a11c-289b1971775f,3f7a9aee-2d10-4426-855b-de9a48b278ce.rna_seq.augmented_star_gene_counts.tsv,c9209dd6777e11e93691cecafa57033a,manifest_only,open
+Tumour RNA manifest,46.0,87d1edd3-df03-4046-a888-86baa85639b6,8ce815e6-3c63-4cbf-8480-4f07867f18da.rna_seq.augmented_star_gene_counts.tsv,872ff233eaee490ee0d78b06b3d83cb6,manifest_only,open
+Tumour RNA manifest,46.0,892294a6-6b94-4284-bae3-9eb0bdc853f6,981bfd73-1d4c-47c0-870a-b9a6300858dc.rna_seq.augmented_star_gene_counts.tsv,6959c489a603e1f8d501b811b7446fb7,manifest_only,open
+Tumour RNA manifest,46.0,8ddad1cb-d2ab-4fbf-865e-f134fcce0194,3c6fdcc9-916b-4ec2-be58-1dd15e7d94a2.rna_seq.augmented_star_gene_counts.tsv,c45bc11b5e9c813d6bf503bfe169abb5,manifest_only,open
+Tumour RNA manifest,46.0,929473bf-434c-438e-b16c-c34bfb0b98ea,cbf298e2-94bb-48c9-ae07-408081055497.rna_seq.augmented_star_gene_counts.tsv,3a173e4bcea95466609b76c19454dc83,manifest_only,open
+Tumour RNA manifest,46.0,9835daf0-92cc-4237-838d-b122a15aa1f1,dad295e6-b4f8-4ad1-8439-acc3f903cfb0.rna_seq.augmented_star_gene_counts.tsv,ad4404bac2770b4fba3453695cc0b5b2,manifest_only,open
+Tumour RNA manifest,46.0,990303de-eff3-4418-b305-9bf63236826f,593623b6-0f7d-4089-8697-518c573c86c6.rna_seq.augmented_star_gene_counts.tsv,c916a952c9cf5f9fa90707190b35eaf3,manifest_only,open
+Tumour RNA manifest,46.0,9bf51961-c60a-43df-87eb-a64dae9e4e10,52beaa60-92f3-48cf-a695-78bb66ccd4f6.rna_seq.augmented_star_gene_counts.tsv,178a1bafa3baf212e8d0ac4e73c478ff,manifest_only,open
+Tumour RNA manifest,46.0,9db8b103-5f3a-439b-993c-14879744c30a,7f9b4506-b00b-4b6f-8469-d0e4a73df1d4.rna_seq.augmented_star_gene_counts.tsv,ce4a992807ad6e324027faca1177ba8d,manifest_only,open
+Tumour RNA manifest,46.0,9f0a9ce9-6258-4a82-84c1-dc017a7eb760,129a4f1c-81ee-4ebb-8c97-0a60fcc114d6.rna_seq.augmented_star_gene_counts.tsv,734863b21c2394f695dd66446c1ff58b,manifest_only,open
+Tumour RNA manifest,46.0,9ffe0bdc-838e-4715-8fd3-31f032c8f46e,96f7dff7-660b-4700-88b3-6479ad02f20c.rna_seq.augmented_star_gene_counts.tsv,5625ab3cfe5ea5e0552b8886e9377372,manifest_only,open
+Tumour RNA manifest,46.0,a308da6a-7eec-4a96-8884-d6ea49637744,14797b04-c56a-4ceb-bd0f-a4e785e90f75.rna_seq.augmented_star_gene_counts.tsv,f0cecb0ee5d1b480a3579cd29f642f1c,manifest_only,open
+Tumour RNA manifest,46.0,a412b415-0692-4adf-8447-067ad69913d7,fcb42a31-a716-430f-a0a1-001766fc62b5.rna_seq.augmented_star_gene_counts.tsv,fd911ac5bbe78ead902c93f526838477,manifest_only,open
+Tumour RNA manifest,46.0,a5e1a78c-7e7a-41e8-8c45-872028f6b5a0,f3df8eaf-1fd2-4e08-ad48-ce5aa1d64e19.rna_seq.augmented_star_gene_counts.tsv,8c4001334cd5c6c75047c18a58a1d81a,manifest_only,open
+Tumour RNA manifest,46.0,a60f0ff5-6f4c-43a1-8dda-10b882880bfc,c9494f0c-d6df-4dc9-a174-dfd53f121ee8.rna_seq.augmented_star_gene_counts.tsv,5d1111de1b542967a55a7b1c333573cf,manifest_only,open
+Tumour RNA manifest,46.0,a777fb14-4498-4f32-bccb-1e8521567302,96780e00-b519-4bec-a49b-c2cc2d19a744.rna_seq.augmented_star_gene_counts.tsv,6d7026d174217106f4ba9a89afc59647,manifest_only,open
+Tumour RNA manifest,46.0,ab24be1b-969c-48f2-bc98-8b89bc719b4c,2a48ffd2-9212-48f4-a836-7572eb2feffe.rna_seq.augmented_star_gene_counts.tsv,e3867dbc0c259e4a45e585822b6ee6ba,manifest_only,open
+Tumour RNA manifest,46.0,ace52699-f049-4a11-ab3d-ce3719c62e41,0e3e11b9-9f43-4a0d-8665-023fae9f8b00.rna_seq.augmented_star_gene_counts.tsv,7edb44b06da1d77cd7dde2a9eece24a8,manifest_only,open
+Tumour RNA manifest,46.0,ad8bf3fe-2831-4c1c-81f9-c65e09b2d45e,34d64c67-b35b-418e-a7b2-759804876762.rna_seq.augmented_star_gene_counts.tsv,6367a7f9e1c6082c9ed940caa1751941,manifest_only,open
+Tumour RNA manifest,46.0,b0eade9b-2ce4-4ffd-9db3-56958b452af6,5fd9d2a8-3a95-440c-a0de-8ad5fd86e156.rna_seq.augmented_star_gene_counts.tsv,88b52b517e276c84c611088e63c1d0be,manifest_only,open
+Tumour RNA manifest,46.0,b45e937f-da60-4259-8fa2-e64ee4fdbe95,534541e5-89a2-46bc-98d3-1fed57d6e4c1.rna_seq.augmented_star_gene_counts.tsv,96572e6dc92f8c130db10e361a8012b0,manifest_only,open
+Tumour RNA manifest,46.0,b4de06a8-883b-4d02-afc6-d926c588c4ee,819e9776-131f-4c00-b93c-9936cbcc55b8.rna_seq.augmented_star_gene_counts.tsv,3eb007b6bd0a164f0f79485eeaecbe4b,manifest_only,open
+Tumour RNA manifest,46.0,b6c69243-9731-4578-b037-ac997cbdc7dc,2306a9ab-37ae-4dfd-b992-4f62022c3d4c.rna_seq.augmented_star_gene_counts.tsv,b50857213b4d430cfd349ff5b717b473,manifest_only,open
+Tumour RNA manifest,46.0,b817c1a8-7e62-423e-b7e0-eb9136fe0455,73559b1e-ad93-432f-a7bb-c3946d4120d4.rna_seq.augmented_star_gene_counts.tsv,d165dd36e556a7fcfb1c7748ca6e63de,manifest_only,open
+Tumour RNA manifest,46.0,bae501f3-c0ba-4646-8027-0623869176f4,c6fcbf56-bc49-43eb-981a-ef032465a7ce.rna_seq.augmented_star_gene_counts.tsv,c86025add8ba385b1c7ff06a77deb2f8,manifest_only,open
+Tumour RNA manifest,46.0,bb47dbbf-75f5-4bbf-bd1a-ca81383f211b,2beab6d3-563d-421f-bf4a-7e1f843ec637.rna_seq.augmented_star_gene_counts.tsv,1b6d55b7b00ed84a78c2704a3581775c,manifest_only,open
+Tumour RNA manifest,46.0,bbb70a6e-a91c-4c67-9ec0-b33185ab4f8d,1f7293ad-85b2-4d42-afcc-88cf1027cf5f.rna_seq.augmented_star_gene_counts.tsv,beeb398a1376012fdd784b5c99831e14,manifest_only,open
+Tumour RNA manifest,46.0,c2accf79-6461-4082-b201-c6f881dc6ea2,93f32fe3-cb5b-4910-bf06-e20c876cd8a5.rna_seq.augmented_star_gene_counts.tsv,578577b59eaa0ad09be187e2d01d1b96,manifest_only,open
+Tumour RNA manifest,46.0,c343f781-c1df-4349-aab3-f159329a11da,3a8b14d9-c521-48d4-9400-074d752afe1b.rna_seq.augmented_star_gene_counts.tsv,1b67c1145e085900d7878227a2aa6cec,manifest_only,open
+Tumour RNA manifest,46.0,cc481383-4ebf-410c-8dd7-ef0b117bd035,c2c5b3f8-abe2-4112-9ddd-70056f268137.rna_seq.augmented_star_gene_counts.tsv,97dccb66156f524188e123e11e212ea0,manifest_only,open
+Tumour RNA manifest,46.0,cce2b6af-bff9-4ad0-805d-b32aa6fae985,98a4b8cc-fd54-454c-adcd-6fe9ae159a3b.rna_seq.augmented_star_gene_counts.tsv,9085784f862f100407194d1c8cd177b9,manifest_only,open
+Tumour RNA manifest,46.0,ce886e9b-2167-486f-8d8a-d4fec39d86c9,8a44c8a0-142b-48bb-9809-69914811bacc.rna_seq.augmented_star_gene_counts.tsv,f69b8a27e433a9bd6ea09a17037bf287,manifest_only,open
+Tumour RNA manifest,46.0,db07bd22-cf7a-4504-9491-1bdeb1e14339,c29e5bb3-860d-4f1f-b27d-ae5b9d8c4208.rna_seq.augmented_star_gene_counts.tsv,3510c07447e7c8b228629caf2f48e938,manifest_only,open
+Tumour RNA manifest,46.0,db61f20e-e44a-4992-a9f6-b54fc2dedfb6,e789fc5c-1218-4f07-ba95-b54d8fb93e7b.rna_seq.augmented_star_gene_counts.tsv,f3b18a5a98c462c45eddbf72e1fad7d5,manifest_only,open
+Tumour RNA manifest,46.0,df03bdab-42a9-4467-a767-b584bb60e926,0a11e8dc-5d34-4fcb-b2dc-aa57b4e90fc9.rna_seq.augmented_star_gene_counts.tsv,e7d4985402dfcb4759d691ee846fb762,manifest_only,open
+Tumour RNA manifest,46.0,df452e00-a7e9-4045-83fb-623885a542d4,5444c7d2-9c7e-4b9e-a8ee-7d64c375be17.rna_seq.augmented_star_gene_counts.tsv,4af0fb0fff41735de9f66e7aef844b2b,manifest_only,open
+Tumour RNA manifest,46.0,df504497-a30e-4a11-a62f-dcb46e741dfb,22c48da7-f220-43f4-a1b0-fd57358f7ae7.rna_seq.augmented_star_gene_counts.tsv,730d6953bb60933cf218ba881a93bfa6,manifest_only,open
+Tumour RNA manifest,46.0,e1638627-67cc-44f9-9a79-6748968a06af,4a1a0323-0cfb-4f33-ba44-0039283f9334.rna_seq.augmented_star_gene_counts.tsv,4acba7e50acccbeca6654a3eac1dca42,manifest_only,open
+Tumour RNA manifest,46.0,e20ecad8-f22d-4e2d-99af-bc1be98c5128,085fd4df-27f7-4680-a0b5-8726f9eab370.rna_seq.augmented_star_gene_counts.tsv,132f5101f360a88ccfd95d9e99d7f3bb,manifest_only,open
+Tumour RNA manifest,46.0,e9d3cac1-3a16-4e21-8fe8-a4944ce82cb8,e127acf3-0757-4f24-aff7-0fbe7283b9ed.rna_seq.augmented_star_gene_counts.tsv,170f3279dc7c199d7a65f88fac702997,manifest_only,open
+Tumour RNA manifest,46.0,ef2621f5-ec61-42ee-879f-9d7615372a5e,73fc90cb-2b56-4a6b-8083-42f6647a2478.rna_seq.augmented_star_gene_counts.tsv,2c7c0763767cfe71f81fcd644e3f8c13,manifest_only,open
+Tumour RNA manifest,46.0,f19a1a66-ddc9-4567-80db-d009bb455b25,aa305f5b-4c1d-4bc7-81d5-b2b999b327af.rna_seq.augmented_star_gene_counts.tsv,e0a0a3d05dc990239425b5fe3b6785f1,manifest_only,open
+Tumour RNA manifest,46.0,f201ba16-5cb7-42d0-9865-e413fffa3532,8fa3359f-1e40-448a-aae8-a955c1ca3323.rna_seq.augmented_star_gene_counts.tsv,7f325759820eec2b59903b524ead48b9,manifest_only,open
+Tumour RNA manifest,46.0,f7c8bdd7-48f6-4ecd-a4ae-78ffcb2fb28d,3e08ac76-9fba-40cf-8743-e2e1fb14f067.rna_seq.augmented_star_gene_counts.tsv,4cd0279e8685095a42f2428c471de77f,manifest_only,open
+Tumour and normal DNA calls,46.0,0121a6c3-c7ae-4619-b07a-27bb28541478,87c3bd07-208e-40e5-b427-f4f917260392.wxs.aliquot_ensemble_masked.maf.gz,80a4af8163e804700184db31a288e843,used,open
+Tumour and normal DNA calls,46.0,06c8f74d-21ff-43ff-b921-a364f8010b42,5623afdf-6852-4592-9a22-a36ac4319bb9.wxs.aliquot_ensemble_masked.maf.gz,4b19f22791cac8c377d771bfb2984213,used,open
+Tumour and normal DNA calls,46.0,085615ac-a63a-4092-81c6-7763dfc548a0,1c198ca7-c422-4ea5-928c-77f28fe14eeb.wxs.aliquot_ensemble_masked.maf.gz,fbf8689da995b5746d40c346229d7bab,used,open
+Tumour and normal DNA calls,46.0,08dc3e42-c96a-4550-9f7e-f3ae3b4f728b,717fc03c-19da-4112-8d65-1df5f9b01d6f.wxs.aliquot_ensemble_masked.maf.gz,23caaf40bb74fe5229e5a8b5555f8545,used,open
+Tumour and normal DNA calls,46.0,0c4b4e72-abfc-4f2c-b2d8-cfa019c0f548,fee4c11a-1bad-4007-82c2-f707ac2c7f4b.wxs.aliquot_ensemble_masked.maf.gz,bbe7a675c4f3d26f7eb2651be768cfb6,used,open
+Tumour and normal DNA calls,46.0,10c0500e-d828-4c4b-b574-2035ead37702,3722e40f-ae0a-4d22-b64b-5aae459ac112.wxs.aliquot_ensemble_masked.maf.gz,10f4904c63a70d344009edb32365ee03,used,open
+Tumour and normal DNA calls,46.0,14634f3e-3e1a-45db-8f70-0861a361b6aa,49c7ed58-80e9-4cae-924b-6887da02522c.wxs.aliquot_ensemble_masked.maf.gz,1db69e7864ee7a8eb8ad3f4a0c4db0b5,used,open
+Tumour and normal DNA calls,46.0,15ec8bbf-d413-482f-93c1-4e6ada012b45,01e8d53d-3dc4-4fde-9fe2-f8586469628a.wxs.aliquot_ensemble_masked.maf.gz,c64f317cfd271e0dccf882ecf930065b,used,open
+Tumour and normal DNA calls,46.0,178d9508-7d4d-4e62-b88a-83029c289c15,32df12e5-0d0e-408e-9ee3-58cbf99e66be.wxs.aliquot_ensemble_masked.maf.gz,ea314c57256161fb20427c33eb431953,used,open
+Tumour and normal DNA calls,46.0,1da591c2-45a1-4912-99ef-d797969bedad,a7582bc7-5fbf-41d4-b50a-635838ca7404.wxs.aliquot_ensemble_masked.maf.gz,c5bc9daf475a0180e645d13c8ef0e064,used,open
+Tumour and normal DNA calls,46.0,1efa25a1-2998-4d61-a02c-f112e98322c4,d79c2668-6f1e-4736-ac9e-08e7fa58321d.wxs.aliquot_ensemble_masked.maf.gz,19b8875ab887e6cbbb9bb635625d8edd,used,open
+Tumour and normal DNA calls,46.0,2261346f-f46d-4137-8739-a2b97855b1b3,79ca68ff-75d8-4ccd-908a-15fe74d2d217.wxs.aliquot_ensemble_masked.maf.gz,fb5df2463786fc8f700cb4840f0cdd50,used,open
+Tumour and normal DNA calls,46.0,3015eea2-632f-4290-99eb-76e8d88a14f2,074862f2-acbf-4141-a72a-da28c9cb5f39.wxs.aliquot_ensemble_masked.maf.gz,c73d357d5e2dcfe8398c02a9428f93a2,used,open
+Tumour and normal DNA calls,46.0,33517eb8-ce28-410f-85b3-e4e14a75e4ad,2d20c120-22b3-4c99-b5de-5cec0a7dd839.wxs.aliquot_ensemble_masked.maf.gz,f8c55adc6edf8adf8f2a1eb9c4322d61,used,open
+Tumour and normal DNA calls,46.0,368ec743-957f-4599-8627-aa1a8e871056,83798b8a-d1bf-4e49-927c-b584f9dc576f.wxs.aliquot_ensemble_masked.maf.gz,78a6dfca16d9ebf84637d8068aa932b5,used,open
+Tumour and normal DNA calls,46.0,42a46e5a-09e0-48ae-85e4-8dcc09785753,d0d1e5e7-26c5-4b5b-b4c5-7e47b41d4c42.wxs.aliquot_ensemble_masked.maf.gz,8b9d48327a25b53bbea47a49b406af71,used,open
+Tumour and normal DNA calls,46.0,42e75696-f91f-4815-add7-2cff3af0e4c1,c15e783a-6783-4764-b9b1-afa1dfed818d.wxs.aliquot_ensemble_masked.maf.gz,c9b7b5001d4c9ddf6ac6570096dc8dc8,used,open
+Tumour and normal DNA calls,46.0,45731335-5a61-4e1c-9d19-673daa536742,0ff570c3-f2f3-46fc-bd84-5054a3b87975.wxs.aliquot_ensemble_masked.maf.gz,f3635ebd8b21ef9617423c34ea79dcdb,used,open
+Tumour and normal DNA calls,46.0,463e5386-ef24-48ae-b39c-4c13ab36e6be,23d0de5d-9159-4edb-969e-efb3e580e56e.wxs.aliquot_ensemble_masked.maf.gz,f64505dc92db11df3ea7f031a5ccacaa,used,open
+Tumour and normal DNA calls,46.0,4dad599e-bbfb-42a5-b23f-13511e29cf1e,e37f949e-f31e-4c48-abaa-27231b24694b.wxs.aliquot_ensemble_masked.maf.gz,a66e62e67678a7fbe0b5a71ffef50c0b,used,open
+Tumour and normal DNA calls,46.0,5405e8df-5f13-4c92-bdcc-d7a7a81c3911,49148ac1-b4d7-45f2-a6ff-46cf3fd82c5b.wxs.aliquot_ensemble_masked.maf.gz,dbd557981ea6a3605bb294f552f8f1b1,used,open
+Tumour and normal DNA calls,46.0,546e44ff-279b-4e74-bb3e-071d408856c9,4afba480-8150-42e7-a03b-8fa54760c1e1.wxs.aliquot_ensemble_masked.maf.gz,c7d68650f99cb59d752aee1e882f8327,used,open
+Tumour and normal DNA calls,46.0,597cdc66-17b0-496a-b51d-778df192aca7,3e9c84da-741e-4647-bc34-a17b4e637f0e.wxs.aliquot_ensemble_masked.maf.gz,8a58ed63b53cc85d9f9a82c13ab53785,used,open
+Tumour and normal DNA calls,46.0,5dc8cf06-98c7-4552-b64d-80304abc70de,563682fe-a266-4e32-85cd-1c785856892f.wxs.aliquot_ensemble_masked.maf.gz,12c955223067b43578626c457dd26428,used,open
+Tumour and normal DNA calls,46.0,63b1b642-8519-454d-b81b-5a2ce519e96b,3402b3fd-ce3d-4f5c-9fcd-c5670efacf4c.wxs.aliquot_ensemble_masked.maf.gz,25a7b457cb99fcfb1edccf4b30f6524a,used,open
+Tumour and normal DNA calls,46.0,64cd7216-82b7-4576-8b36-e68eb05e8a68,72725611-02d2-4c38-837a-249a9eb41373.wxs.aliquot_ensemble_masked.maf.gz,82bfef0b6726094369a4395f7d8a521e,used,open
+Tumour and normal DNA calls,46.0,68212b71-6b6f-4825-91f5-80ee54a7f679,674ea8d3-9ab3-4f82-99e3-3fe2481e756c.wxs.aliquot_ensemble_masked.maf.gz,68db04b0e58c34387e176df06edde45a,used,open
+Tumour and normal DNA calls,46.0,683d979f-0ced-4839-b61b-c26f065c1da6,f099efdd-6021-4afd-9748-733e5056c0a4.wxs.aliquot_ensemble_masked.maf.gz,c9201e56c742b0a905372757213915f1,used,open
+Tumour and normal DNA calls,46.0,6f90c03c-96f5-47dc-85fa-279c634b257e,d866327c-a734-4386-b4ca-7a30353baaa8.wxs.aliquot_ensemble_masked.maf.gz,4d75bb3cd129e1080614fd5b0e10e799,used,open
+Tumour and normal DNA calls,46.0,73a2cb7b-27e6-4f65-94da-9c835ebf0921,78a71c8d-9b98-41b1-a206-3123f7cdddd7.wxs.aliquot_ensemble_masked.maf.gz,a02c6e1b26217dd90d77ffa2545207aa,used,open
+Tumour and normal DNA calls,46.0,78e931f1-010b-4321-9b21-f60fa0f95f06,0bfa896a-57ec-4fa5-adc4-bc78c3478ed7.wxs.aliquot_ensemble_masked.maf.gz,0713a9cd820e696d90c574ca6391ea85,used,open
+Tumour and normal DNA calls,46.0,7c4c42d3-93a5-4222-9d7f-baee2ccb9694,6eb5d46b-ab8b-47f0-a36e-e73f9e05542e.wxs.aliquot_ensemble_masked.maf.gz,428a906528382b5c57248ed6bd3c9810,used,open
+Tumour and normal DNA calls,46.0,7d7063a3-af4b-48bf-b6ac-d1221d7ca1d4,148d11f3-a276-4c00-a261-767cf195309c.wxs.aliquot_ensemble_masked.maf.gz,34a08d4b116d816e73f5c044c95556cd,used,open
+Tumour and normal DNA calls,46.0,806c719d-7919-46a1-80bf-5239b2d951f3,ade490e6-b430-4ee5-8160-52810d506048.wxs.aliquot_ensemble_masked.maf.gz,c438999e781086c0bd61d4164e992dc9,used,open
+Tumour and normal DNA calls,46.0,80f7616d-b100-45a1-92c5-e804690ccbd6,3fa65836-a88c-474d-b157-31cf78ef340a.wxs.aliquot_ensemble_masked.maf.gz,5741eab092c25241842f2631e3ed1bfd,used,open
+Tumour and normal DNA calls,46.0,817fc690-3aed-489d-a74d-d74f53610656,67285c0c-aa78-4b02-bd0d-824fcce3bee0.wxs.aliquot_ensemble_masked.maf.gz,4a97f3e6fc9d00cd95d8b011234f26a2,used,open
+Tumour and normal DNA calls,46.0,8412af57-4d6f-44eb-be68-7c175c6b4be7,08b3fa43-ccda-4429-86aa-c61fe590c20b.wxs.aliquot_ensemble_masked.maf.gz,5a375a4eac044166c8599ffe19920eba,used,open
+Tumour and normal DNA calls,46.0,84bd7d30-18aa-4178-99ff-717360005681,5fe6f1f9-2825-47e1-84cd-6e45a6b34d9c.wxs.aliquot_ensemble_masked.maf.gz,e8a94b26d55191f2d438412fc23efc76,used,open
+Tumour and normal DNA calls,46.0,88dd94aa-b147-44d9-9a20-f5ee3e0e99c8,9ebd8976-aa26-491e-8406-86574f6cd76a.wxs.aliquot_ensemble_masked.maf.gz,90f3f5f23675a9179b468e12d85c111d,used,open
+Tumour and normal DNA calls,46.0,8a6d9946-9ac1-4924-9d24-f8a7e0fbcf72,1d2d325a-9f06-4f14-9ed1-db7e3f203117.wxs.aliquot_ensemble_masked.maf.gz,1df85098c8481b563d42f01fcf77936f,used,open
+Tumour and normal DNA calls,46.0,902cb049-bebf-4684-8002-eaf909b26323,3c2fc414-420c-4190-941e-26a14a62cfc2.wxs.aliquot_ensemble_masked.maf.gz,0ef6b44a88b73dc5479df17f30b4a863,used,open
+Tumour and normal DNA calls,46.0,9039f4ee-9316-4c52-bbff-e50b2354adfe,3e50ab05-e910-4dfe-b17d-b1e123539c2c.wxs.aliquot_ensemble_masked.maf.gz,2f8a89c3f64a60b39dd66ecd58e8ebae,used,open
+Tumour and normal DNA calls,46.0,94863b6b-7cbe-4aa4-90a0-cb5a1fa25436,b9159d8c-37b7-43fc-bb66-5ef1c17ef8ff.wxs.aliquot_ensemble_masked.maf.gz,14d2a11563d1d1275495a0403a3d12e7,used,open
+Tumour and normal DNA calls,46.0,99503d51-c6d3-4116-9952-485963a90730,df21a677-bf91-4f94-be05-7be5f87730fa.wxs.aliquot_ensemble_masked.maf.gz,35740bcd39aefc7d5904a8d31b9cec8b,used,open
+Tumour and normal DNA calls,46.0,99f5aa40-a043-420d-9ec8-9f7f1a420376,6c61a0df-1228-4052-b28c-38c44e3d4e60.wxs.aliquot_ensemble_masked.maf.gz,b9d2334a464201208b3a91750ece3cf3,used,open
+Tumour and normal DNA calls,46.0,9f22ba12-9cf9-4b68-9561-8096d2d46355,9c5a8417-312f-4584-abb8-2afc0ff976f5.wxs.aliquot_ensemble_masked.maf.gz,b965546e059e5e9e754c104421f35a4c,used,open
+Tumour and normal DNA calls,46.0,a37b6c13-f8e1-4cfb-916d-72eb2d117c03,18ec59c0-c051-4c4d-8829-d978f1242741.wxs.aliquot_ensemble_masked.maf.gz,b278c9af3b8d42c373367bdf1464c40f,used,open
+Tumour and normal DNA calls,46.0,a3b204a6-1be9-457b-826d-e5ee282829d8,37c8101a-899f-401e-9d7d-3269e3658254.wxs.aliquot_ensemble_masked.maf.gz,06cd98a4faf1319897fe830915ae06c2,used,open
+Tumour and normal DNA calls,46.0,a594321c-a1aa-45c7-8460-ee554b75c97e,c714f92e-558d-4f85-8994-7382693f7cdf.wxs.aliquot_ensemble_masked.maf.gz,c2d7e79060cb822e21b1d0a1e18af61c,used,open
+Tumour and normal DNA calls,46.0,a97a7f5f-1cfb-475e-93f3-aef0583da7ea,bc6315e3-b3cf-4474-8335-cb98e500833e.wxs.aliquot_ensemble_masked.maf.gz,b63e7dd7fdfd978ff5d425d0d6df8906,used,open
+Tumour and normal DNA calls,46.0,aa1d3843-145a-4e36-9494-86eb54c0bcf8,a2eae656-2df6-40df-bc06-478163e5bdab.wxs.aliquot_ensemble_masked.maf.gz,7a7f0276841b45aac9fded9aad3077af,used,open
+Tumour and normal DNA calls,46.0,afe8896f-ed8a-4c9a-972a-2b2b85afd56c,95ed9546-4bd8-4b48-b664-1e38829b23e3.wxs.aliquot_ensemble_masked.maf.gz,38d01ab5c94867a03c1021e289f6ed13,used,open
+Tumour and normal DNA calls,46.0,b22cb1a6-e0f7-46b2-8067-e9117e5004d4,aa64d00a-b405-4526-a033-bd308fe79c5b.wxs.aliquot_ensemble_masked.maf.gz,2e16849d524db2dcae7f08b2f5211964,used,open
+Tumour and normal DNA calls,46.0,b57794b8-77dd-42a3-931b-5ca6e6ca3030,a41c93c6-e79d-4852-953a-c0597f74d0c7.wxs.aliquot_ensemble_masked.maf.gz,87e1f03ae5e027d508a8425c156f260e,used,open
+Tumour and normal DNA calls,46.0,b9e60d1f-e1a5-4afd-bb85-8d7586646e45,10fd9e5a-9730-4ca1-a470-35eba9903ab7.wxs.aliquot_ensemble_masked.maf.gz,b713ed914ceae37727f22308c46d2744,used,open
+Tumour and normal DNA calls,46.0,bc70453f-1898-4235-95d2-bb163a09d767,150f8a17-f186-4f5f-8368-824ff22f2ebd.wxs.aliquot_ensemble_masked.maf.gz,cbf9f4bf13dc51b97ddbbd36f1deb397,used,open
+Tumour and normal DNA calls,46.0,bee4438b-3fbe-4a18-ba0e-749b7c399520,343bc0d2-67fc-4446-bfb7-1e1c57ace519.wxs.aliquot_ensemble_masked.maf.gz,1232b68a5d41b351d97e33154f9f7f4f,used,open
+Tumour and normal DNA calls,46.0,c1b30b2d-d92e-4d52-90f1-846bf9f5dba9,b7179d2e-e846-4247-a963-c960ea4511c8.wxs.aliquot_ensemble_masked.maf.gz,04620452a9942c8c74a1276c44ed5ce7,used,open
+Tumour and normal DNA calls,46.0,c1da8b3c-9372-482c-b448-6c4948f7bdfd,f9bf3014-14d5-469f-a101-acf2f5e128ee.wxs.aliquot_ensemble_masked.maf.gz,8b646b92472120434f58e94d08213ecb,used,open
+Tumour and normal DNA calls,46.0,c75ce350-402d-4d1e-959e-e7a62c83f6c3,9b05be39-3c52-4e17-93d6-1a9c622c73d5.wxs.aliquot_ensemble_masked.maf.gz,36c59dc13e952f60bcb899f0b2bab98a,used,open
+Tumour and normal DNA calls,46.0,ccb0546a-7557-44e6-8fbd-39df6c72e998,526a5161-6921-4c86-9c96-629573f09efd.wxs.aliquot_ensemble_masked.maf.gz,1e50f8defad846507bd4b9d2cf80e39f,used,open
+Tumour and normal DNA calls,46.0,d1b83294-f226-4a26-b60c-601ea22ba6b0,3fa2c611-fe96-41ec-8a00-2b46cd730896.wxs.aliquot_ensemble_masked.maf.gz,aa582533600f13eb7536be30c034e975,used,open
+Tumour and normal DNA calls,46.0,d3d61acb-c135-4631-acec-8d4031093a70,6d1b211f-2212-49d0-8654-4550aefb9e59.wxs.aliquot_ensemble_masked.maf.gz,1ca2613041f22b498e000b012942939f,used,open
+Tumour and normal DNA calls,46.0,d54ec8e2-d534-4034-a036-d94c67cfd424,e3e3092e-9d8a-4ee0-aca9-b96d4ae85ff5.wxs.aliquot_ensemble_masked.maf.gz,0163b0e8f7678e4fcd3dec807dc3f285,used,open
+Tumour and normal DNA calls,46.0,d79e33f3-cf31-4798-9278-4571536ec4c2,856aea07-54b1-4154-9036-4bcd5cc753a7.wxs.aliquot_ensemble_masked.maf.gz,dd454e2173ba4b90bc90f48f074909f7,used,open
+Tumour and normal DNA calls,46.0,da51eb21-62b2-48f5-9f8c-a05248ac3c63,fe22b003-4498-4772-b50f-c597b2b4ba2b.wxs.aliquot_ensemble_masked.maf.gz,32300b0c0810e04ed34f1109861917f6,used,open
+Tumour and normal DNA calls,46.0,dcc7b0a6-7b05-4fa1-8dbc-72cb9188a548,7b413fc5-9285-4a73-93d6-7e09afd478d0.wxs.aliquot_ensemble_masked.maf.gz,eb444a4d302a9cd5474bb5c66528e5ec,used,open
+Tumour and normal DNA calls,46.0,df6156a5-6f74-4dce-8f2e-8f98550c6b6c,90ea3402-5438-48d7-8195-7207a5b4ab98.wxs.aliquot_ensemble_masked.maf.gz,3f3cc9c255d2048f1f1c17628f7a270c,used,open
+Tumour and normal DNA calls,46.0,e0afe821-cb8e-487a-8fe5-92e7f9e3d137,84974264-b654-4f88-bdd4-0ee18f90d7d8.wxs.aliquot_ensemble_masked.maf.gz,14f5ee4bc63f664b7be743174e3a8a36,used,open
+Tumour and normal DNA calls,46.0,e26d6530-33a4-4f91-9d84-40ad0f2b5ea3,6f9e9418-1056-4c47-b559-d4b08cbe4d33.wxs.aliquot_ensemble_masked.maf.gz,94010b2cec2ad678879f3d2b9458e211,used,open
+Tumour and normal DNA calls,46.0,e2b7b02a-9b6b-43cc-a430-f18b565e8a20,a0723267-c2a2-4d20-8398-c50828b6f46d.wxs.aliquot_ensemble_masked.maf.gz,c60c06d173c4a07e6089aa44b9242cc1,used,open
+Tumour and normal DNA calls,46.0,e2c19b73-08e1-4dde-bfa3-a97313c2051c,8ab41759-32a6-4b72-911f-507260ed2c9a.wxs.aliquot_ensemble_masked.maf.gz,549b8f693ff1c979989348c3384b74f1,used,open
+Tumour and normal DNA calls,46.0,e98d04b5-71b8-49cb-979a-c2684a9cc74f,f72a5259-0146-44dd-b291-cdeac90d4679.wxs.aliquot_ensemble_masked.maf.gz,424d5e1c38610a1831735f16ce827ca4,used,open
+Tumour and normal DNA calls,46.0,e9b5f716-ee0e-46d6-a4ca-e2b9003a436a,963ab360-a6c6-4ceb-8546-be217ff8be35.wxs.aliquot_ensemble_masked.maf.gz,b0d3615ff552d310d3c8795854d93742,used,open
+Tumour and normal DNA calls,46.0,eb3743c1-f5ac-4003-8fe3-7b6170dfbc78,8fe36903-14d0-481a-af5f-b50b10327bba.wxs.aliquot_ensemble_masked.maf.gz,12f3a1f6a5ffb9d72c9121b455f0c99d,used,open
+Tumour and normal DNA calls,46.0,ed2b0997-51ad-44b3-b865-9872bbdfeaac,42cc08c5-3e5b-415f-af35-0643fcb9329e.wxs.aliquot_ensemble_masked.maf.gz,d50cc131618a1ecfcde95b82ae590ec5,used,open
+Tumour and normal DNA calls,46.0,f09a0f5c-d15f-40c1-b60a-586f4b4f7701,a5e85aa5-64db-4a3e-9419-aad9bba12488.wxs.aliquot_ensemble_masked.maf.gz,33f03c1d59db9b056ac93862b937a187,used,open
+Tumour and normal DNA calls,46.0,f6d4d79d-d385-4efc-a945-c83d419eb827,689ebff3-25a3-4492-8391-0bbb7919dcc5.wxs.aliquot_ensemble_masked.maf.gz,bdd76cc453043de23960e71b888b42b9,used,open
+Tumour and normal DNA calls,46.0,fa1256ab-223b-4af0-90d1-6cd404fcb585,275640ab-8485-40fc-a9b7-bfad6eb75796.wxs.aliquot_ensemble_masked.maf.gz,f4455510f01685f780f9608b900540f8,used,open
+Tumour and normal DNA calls,46.0,fbee4520-dde8-431b-8e7d-62ea26097dd7,ec6ebe80-e3ba-4fa2-8ec6-dbe6401125e1.wxs.aliquot_ensemble_masked.maf.gz,88b1a8328a43b81f50d6c27ff6a64ace,used,open
+Tumour and normal DNA calls,46.0,fbf056f2-8cd3-4ad1-83a1-608f41362823,7a5fb9c5-bc52-4c7f-a65f-8660e7fca8d8.wxs.aliquot_ensemble_masked.maf.gz,7db033004dec9cf556d9c87fc02f36de,used,open
+Clinical and specimen supplements,46.0,0277f676-24c7-4a4b-90d3-3897e3b27a27,nationwidechildrens.org_biospecimen_sample_luad.txt,1b179d028702476065f6bdfd533bbb2e,used,open
+Clinical and specimen supplements,46.0,42bf5eb2-bc49-45be-b18a-290f712b006c,nationwidechildrens.org_clinical_patient_luad.txt,4a21048ad826b65c80252b4f4dd2f995,used,open
+Clinical and specimen supplements,46.0,f4b19626-a243-43a6-8257-cfe44cefa118,nationwidechildrens.org_ssf_tumor_samples_luad.txt,77db113d4fd165661fa1d63bfd93f7e9,used,open

@@ -1,0 +1,586 @@
+case_barcode,tissue_source_site,pathologic_stage,staging_edition,diagnosis_prior_treatment,specimen_neoadjuvant_treatment,procurement,matched_primary_sample,rna_file_ids,dna_file_ids,clinical_egfr_test_performed,clinical_egfr_reported_variant,public_egfr_calls,public_egfr_filter_flags,egfr_audit_status,cohort_outcome
+TCGA-05-4244,05,,,,No,Lobectomy,TCGA-05-4244-01A,ef337612-6a73-4c29-a8b0-85557cbeaff4,c2da598c-2663-437d-847b-e0ae228c60fb,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4245,05,Stage IIIA,6th,No,No,Tumor Resection,TCGA-05-4245-01A,369058a0-4e50-43b3-b3e0-e2a7eafd5c76,,[Not Available],[Not Available],,,not_evaluated,missing_matched_rna_or_dna
+TCGA-05-4249,05,,,,No,Lobectomy,TCGA-05-4249-01A,320660cd-100a-4f5a-a604-4de3ced7f042,082e03c5-f49f-455e-9e6d-b477b962deca,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4250,05,Stage IIIA,6th,No,No,Lobectomy,TCGA-05-4250-01A,72db648d-0ff7-418b-b7bd-590eda282f74,10c0500e-d828-4c4b-b574-2035ead37702,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-4382,05,,,,No,Lobectomy,TCGA-05-4382-01A,f2d6b758-501e-447a-a3d0-f899e532ac84,879297cc-5afe-48aa-9a38-e8b1c6fe0a32,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4384,05,Stage IIIA,6th,No,No,tumor resection,TCGA-05-4384-01A,b4de06a8-883b-4d02-afc6-d926c588c4ee,683d979f-0ced-4839-b61b-c26f065c1da6,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-4389,05,,,,No,Lobectomy,TCGA-05-4389-01A,7d27e93b-f225-4b30-91b7-5b968d04d783,a75577ce-cb7c-4f0f-8244-42289449dcc9,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4390,05,,,,No,Lobectomy,TCGA-05-4390-01A,780617e8-6a28-4774-b1e6-3135e1932327,f09497c7-2fbe-4355-81c7-bfa2dea95b9a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4395,05,Stage IIIB,5th,No,No,Pneumonectomy Left,TCGA-05-4395-01A,84f2b69e-86e5-4bf6-a11c-289b1971775f,368ec743-957f-4599-8627-aa1a8e871056,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-4396,05,Stage IIIB,5th,No,No,Lobectomy,TCGA-05-4396-01A,5ddf8f4a-edd8-4b97-8d4d-76655d9018c5,bc70453f-1898-4235-95d2-bb163a09d767,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-4397,05,,,,No,Lobectomy,TCGA-05-4397-01A,ba3e1d1e-3193-4770-9c57-b4ff1502af38,a5705599-51bd-4f67-83ba-a1e1a1bdd62f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4398,05,Stage IIIB,5th,No,No,Pneumonectomy right,TCGA-05-4398-01A,a308da6a-7eec-4a96-8884-d6ea49637744,8a6d9946-9ac1-4924-9d24-f8a7e0fbcf72,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-4402,05,,,,No,Lobectomy,TCGA-05-4402-01A,2e0c7cfb-2794-4c86-b43e-8215c39186d8,31bf0f34-6f72-450f-8aef-72107c21af1a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4403,05,,,,No,Lobectomy,TCGA-05-4403-01A,4981d1f3-2824-4cd0-81b8-e12a9727a248,9ff327bf-3a69-4255-9504-10d14725eeb4,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4405,05,,,,No,Lobectomy,TCGA-05-4405-01A,9dffc7c0-da78-48a9-b438-a4886a45048e,345f1cca-aabd-493a-b873-e6c3c3e5910f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4410,05,,,,No,tumor resection,TCGA-05-4410-01A,38259364-ebcb-4f5f-8471-8ffe7e3267a7,3050678f-ea4a-419a-9553-ade8d2411e88,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4415,05,Stage IIIB,6th,No,No,pneumonectomy left,TCGA-05-4415-01A,892294a6-6b94-4284-bae3-9eb0bdc853f6,dcc7b0a6-7b05-4fa1-8dbc-72cb9188a548,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-4417,05,,,,No,Bilobectomy,TCGA-05-4417-01A,62560d5c-0cae-4fc7-820a-9c1236eb2c80,21f5e156-ba30-4ced-8c5b-8276a47950b9,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4418,05,Stage IIIA,6th,No,No,Lobectomy,TCGA-05-4418-01A,7429ab01-a223-4be3-9b41-99100ea06d99,aa1d3843-145a-4e36-9494-86eb54c0bcf8,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-4420,05,,,,No,Bilobectomy,TCGA-05-4420-01A,65b91a69-f98e-49b5-8f87-667dd0aeafdf,3d39851c-b7e3-4b8e-a3ea-da1a307eb6fe,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4422,05,,,,No,Lobectomy,TCGA-05-4422-01A,60477322-5657-495a-8ce3-4f806acd3dcb,7da26466-6b9e-483d-af5b-94803e6e4a51,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4424,05,,,,No,Lobectomy,TCGA-05-4424-01A,07a53d2a-ebf6-4517-880a-064bae5ee972,355df740-8958-4df9-a492-a76be0f9dd41,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4425,05,,,,No,Lobectomy,TCGA-05-4425-01A,e6629c88-a050-41ed-afe7-e74255f4d3b1,0b893e93-dd75-4593-b1b3-336bcebb5bfd,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4426,05,,,,No,Lobectomy,TCGA-05-4426-01A,f1b1d4ff-2556-44c0-80b0-1fd3b659c227,70ccbc99-2137-4eb2-8466-dfc50ca0cb00,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4427,05,,,,No,lobectomy,TCGA-05-4427-01A,4297f902-2495-48fb-af36-31e61f727215,a13ce267-8b9f-419d-92d1-4e38dfc006b2,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4430,05,,,,No,Lobectomy,TCGA-05-4430-01A,06d5f913-5f62-4200-8a51-26c8fa2052b4,76dce8cc-38ff-4ddf-8272-0e405d82f63a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4432,05,,,,No,Lobectomy,TCGA-05-4432-01A,2281a9d6-bd48-418a-9ad1-04b06a251e47,8ef33e93-f001-4967-8243-fc0069390f28,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4433,05,,,,No,tumor resection,TCGA-05-4433-01A,3aa81439-d4cc-41ef-9568-e6a11c8b1b52,ab706b48-1249-48d6-8297-c1eb62617c6d,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-4434,05,,,,No,Lobectomy,TCGA-05-4434-01A,25f44be3-2e4f-4121-ac23-21bd3866dbce,9510a555-586e-470f-855d-79a7e687cc44,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-5420,05,Stage IIIA,6th,No,No,tumor resection,TCGA-05-5420-01A,b0eade9b-2ce4-4ffd-9db3-56958b452af6,84bd7d30-18aa-4178-99ff-717360005681,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-5423,05,,,,No,lobectomy,TCGA-05-5423-01A,b0dc4a18-3099-46fc-a518-9e411c6c15f3,84191788-91d5-481d-b6d6-0d8b7600f357,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-5425,05,,,,No,lobectomy,TCGA-05-5425-01A,26ea6a31-ea33-4bb9-814f-c0840dafe69e,97975bd4-2fb8-460f-812b-bea62e380149,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-5428,05,,,,No,lobectomy,TCGA-05-5428-01A,e17426a8-cf69-4ed4-b54e-cc33cbadf095,aa57de4e-7f8f-4c9c-a185-4ab87bb9e438,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-05-5429,05,Stage IIIA,7th,No,No,pneumonectomy left,TCGA-05-5429-01A,2a9f6775-bb04-4262-9eb2-d64a8e027010,45731335-5a61-4e1c-9d19-673daa536742,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-05-5715,05,,,,No,tumor resection,TCGA-05-5715-01A,20daa4af-7d88-42c8-9279-34372e687e5d,a06d22e0-4cbb-4bd7-ad0f-e08c1f5ac64a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z000,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z001,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z002,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z003,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z004,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z005,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z006,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z007,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z008,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z009,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z010,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z011,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z012,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z013,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z014,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z015,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z016,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z017,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z018,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z019,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z020,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z021,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z022,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z023,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z024,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z025,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z026,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z027,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z028,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z029,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z030,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z031,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z032,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z033,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z034,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z035,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z036,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z037,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z038,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z039,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z040,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z041,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z042,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z043,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z044,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z045,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z046,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z047,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z048,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z049,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z050,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z051,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z052,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z053,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z054,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z055,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z056,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z057,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z058,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z059,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z060,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z061,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-17-Z062,17,,,,,,,,,,,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-35-3615,35,,,,No,Lobectomy,TCGA-35-3615-01A,9726aa3d-8a66-4568-92e5-c092c05a9a5d,,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-35-4122,35,,,,No,Lobectomy,TCGA-35-4122-01A,58dcd45a-714f-4a22-b367-813dd41829de,40d5190b-b6ed-4616-9981-a3b7eb2d7c2b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-35-4123,35,,,,No,Lobectomy,TCGA-35-4123-01A,5a7bd024-3d92-4e64-86bd-b6eea34f6526,15a1e41c-d1b4-435d-816e-930c8731998e,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-35-5375,35,Stage IIIA,,No,No,Tumor Resection,TCGA-35-5375-01A,0052ae83-7ae5-470a-a125-5cd94a9fa9e9,7d7063a3-af4b-48bf-b6ac-d1221d7ca1d4,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-38-4625,38,,,,No,Lobectomy,TCGA-38-4625-01A,242a2880-95da-453f-892d-fafd49a4865e,878e541b-61a0-443f-8921-78d76525f72c,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-4626,38,,,,No,Lobectomy,TCGA-38-4626-01A,d1a18468-9c02-4d61-8e3e-43a6d23d402e,74d9e845-4334-4178-9da3-11b3c07a225d,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-4627,38,,,,No,Lobectomy,TCGA-38-4627-01A,08971a88-cb64-4030-93e5-08d77d2ed654,b883874a-5435-4fa9-af0d-42bf7056184c,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-4628,38,,,,No,Lobectomy,TCGA-38-4628-01A,8cdb3ed5-5922-4833-b255-30d9322f8fe9,43ef9d3f-7b63-4369-b66c-0bbdf5ca3a84,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-4629,38,,,,No,Right Thorasectomy,TCGA-38-4629-01A,6855a406-c085-45c7-b789-981786f0c775,470b8e24-fe52-48ef-a2ff-dccc721d7a8b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-4630,38,,,,No,Lobectomy,TCGA-38-4630-01A,739b3fc4-0924-4d13-aecc-acc93cb9f486,a2e630bf-b7a4-4f1c-af45-21183089137f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-4631,38,,,,No,Left Lung Removal,TCGA-38-4631-01A,cab5b00a-9cf2-4e1f-b2f3-93d27b73631e,374e13e1-98a8-4b65-94da-0d78ae51df5a,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-4632,38,,,,No,Lobectomy,TCGA-38-4632-01A,665a7af8-9c2d-4a31-9a22-da89fc7107b2,7c1ee4b7-387a-4b4a-9e2f-bfe892cf5d70,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-6178,38,Stage IIIA,,No,No,Tumor Resection,TCGA-38-6178-01A,ace52699-f049-4a11-ab3d-ce3719c62e41,da51eb21-62b2-48f5-9f8c-a05248ac3c63,YES,Exon 19 Deletion,p.E746_A750del,,exon_19_deletion,matched_rna_and_dna
+TCGA-38-7271,38,,,,No,Tumor Resection,TCGA-38-7271-01A,81d92351-c619-4585-9281-de33eaaabba4,2adbac87-1656-4f60-b224-b10feef293ec,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-38-A44F,38,,,,No,Tumor Resection,TCGA-38-A44F-01A,7cb19688-bac4-41bf-b69e-977ac0da0aa1,89b69526-12a8-48f2-a23c-7af1523b1124,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2655,44,,,,No,Tumor Resection,TCGA-44-2655-01A,eac5ebd0-d788-4908-8eb7-976d6b611667,3c34b137-098b-4e76-9ed1-52e1be916fd0;d4e5b954-7314-4b14-b328-c5d6fd8a0e6d,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2656,44,,,,No,Lobectomy,TCGA-44-2656-01A,201c0fbc-124c-4ef0-b767-393443a47892;77819b24-ea90-427b-8a99-c9a90417c903,132cd160-b702-47f4-a6a7-6e9c02c26586;5d72331e-bf31-49b2-9564-0f64dac55943;6bd62e34-5534-4ee0-b69b-c40ab757489d;a066b306-49fe-47c4-a19f-f86f40ada4d5;d11b9ed4-e69b-4d10-a44c-84879e609198,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2657,44,,,,No,Wedge resection,TCGA-44-2657-01A,93db566e-8ff9-45b0-afa2-0fbe82b8f580,db8e00e7-5ad7-4fb7-81e7-beabe6700c5f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2659,44,,,,No,Tumor Resection,TCGA-44-2659-01A,dc8e99bb-f021-44e4-8c60-213405ee156a,,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2661,44,,,,No,Tumor Resection,TCGA-44-2661-01A,c3e2e99a-537a-4263-a835-fef5ed2c3588,663bd60e-4763-41ef-8834-bb1e18aa37f3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2662,44,,,,No,Tumor Resection,TCGA-44-2662-01A,2bf191f1-b880-427e-996c-0e75df13d738;946692ad-ed52-4bd8-85ac-efe5178b15b4,4b32ea73-bae1-4655-947a-a71d6fa8b08c;83ea44c2-1dca-4cec-9684-46435070405f;b3405656-8b22-41e2-b049-f4837c2f0edc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2664,44,,,,No,Wedge Resection,TCGA-44-2664-01A,,,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2665,44,,,,No,Lobectomy,TCGA-44-2665-01A,ba8aebd8-07de-46c0-a28f-b2408c36f07f;e8da0b02-8b75-4a85-b91a-6f8d1582a95c,2ecec5c0-eb4f-4a29-9de2-63b0d3bc743f;5624dbfa-bf03-47ec-a7fd-d19af4e38b37;abc142f9-f8e9-4d09-a9ee-7692ab6f3118,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2666,44,,,,No,Lobectomy,TCGA-44-2666-01A,36c7d3a4-193f-49fd-b367-e7aacc4eebe2;52363b7b-f157-4fbe-8388-169b6152c9fe,2af73f9c-cbf2-4796-815a-13e66d7e41f0;7014fc4d-6f54-410c-ac28-4d2cc231ed8c;726c4d16-23fb-412c-90e0-1388a1bf55e1;a617ea8d-9067-47d2-bea1-e6bcd10659b8;b5437fa8-d470-4b69-b53e-c3c187b3a79e,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-2668,44,,,,No,Tumor Resection,TCGA-44-2668-01A,5f2d965a-25df-4736-a675-efeb59341a04;f47927c5-e1e9-4152-9817-79aa6e64111a,3b20883e-ea60-4c63-8f61-acd6ed5a8125;73ba80a3-a225-4bbb-a2cc-ddf898f41ec6;e83b9578-ff82-4210-9468-64c792876884,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-3396,44,Stage IIIA,7th,No,No,Tumor Resection,TCGA-44-3396-01A,bbb70a6e-a91c-4c67-9ec0-b33185ab4f8d,ed2b0997-51ad-44b3-b865-9872bbdfeaac,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-44-3398,44,,,,No,Lobectomy,TCGA-44-3398-01A,f73807f5-edf8-4a4d-8550-048d9c5413e5,04b50865-c367-44be-8288-3c5464135074,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-3917,44,,,,No,Right upper lobectomy,TCGA-44-3917-01A,b0b5b05d-f782-449d-94cf-8fd74a4bd30c,cce0f20b-ae33-43f3-9b5c-583d02611eea,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-3918,44,,,,No,Left upper lobectomy,TCGA-44-3918-01A,cc1174cd-f902-46f0-9e69-b285b2b1317c;cff4fca2-d0e1-4e90-9d3c-639f995fc9ed,02ddde9e-c1d4-443b-95fa-1cb9ebcf30b6;4236883f-0c7e-442e-822e-86fc41b8dbe3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-3919,44,,,,No,Wedge resection,TCGA-44-3919-01A,55bbaa27-e618-48d6-bac3-80e9cfbcdf2c,3d6ba830-9507-4f57-b549-171e1b7019be;b635cad7-32d0-497b-bb81-99beff246299,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-4112,44,,,,No,Right Upper Lobectomy,TCGA-44-4112-01A,1e2233cf-4391-433c-9ef0-c215056ad02e;9af8b2eb-3dbb-4688-a5fd-15abc0460f57,4152e8ad-21fa-4d37-9ddf-1e7dc7cd0745;4306ab9b-e5b6-44b7-a1d1-0e83703582bb;7c930283-5dad-45fb-86b6-b6452c0d3c29;9f0da6b3-341b-43d6-8220-c328eccb99ee;e955024b-d48c-4b1b-9202-f91d85e605be,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-5643,44,Stage IIIA,7th,No,No,lobectomy,TCGA-44-5643-01A,db07bd22-cf7a-4504-9491-1bdeb1e14339,33517eb8-ce28-410f-85b3-e4e14a75e4ad,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-44-5644,44,,,,No,lobectomy,TCGA-44-5644-01A,23ab7447-ba7a-4947-bacf-2c0b209b38cf,71379a24-2b0a-4898-8f23-a773d1809cfc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-5645,44,,,,No,lobectomy,TCGA-44-5645-01A,1c9ada61-d900-4498-9ef1-14a91212faf6;5601dc73-ba9b-4f53-95ef-5fc3de23640c,119683b6-76c0-4d07-93d4-9139375d9556;9e010773-e98c-4202-b149-62b55e62f987;bb64cc75-b312-4771-a03f-4a643d7a25c6;f625525a-8b3c-4e8f-b600-730b3648c166,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6144,44,,,,No,lobectomy,TCGA-44-6144-01A,,a4848ff9-93df-4ba5-afa9-7af2de058ebd,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6145,44,,,,No,lobectomy,TCGA-44-6145-01A,895ca581-915e-4057-b66a-dc2d5213d7e4,c6704b0e-e31e-4511-9d47-ce8b38ceaf65,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6146,44,,,,No,lobectomy,TCGA-44-6146-01A,074b0792-df3c-4b59-9f50-793bc14bcb81;7a2e7511-e77e-4805-82a3-cb9f5939ed26,0182902d-bb3b-4b9d-bb2a-1b00c14e3b11;6228cd71-8166-4c66-baee-187e38153782;69adb489-727b-4be4-afd8-86ac2f5c51dc;6a815cf2-e7f7-4e6b-b93a-6f4c562835bf,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6147,44,,,,No,lobectomy,TCGA-44-6147-01A,3c9960fd-92f3-4bab-9771-933c95edc37f;9a64a124-9787-4378-ba01-b79aa183f25f,101c7666-42ea-45d9-8288-16a3cbd47274;7372ac4c-0221-4164-9dee-e772286dfae3;8416388e-8a30-441d-b14b-bfcec4daf78a;ce22aa4c-5954-4e6a-aeaa-416839ee9376,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6148,44,,,,No,lobectomy,TCGA-44-6148-01A,4a5c811e-d5d9-48d7-9bcc-4c9dc72df8f4,3444cf6c-2deb-4d67-a29e-0fd40fd3d634,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6774,44,Stage IIIA,7th,No,No,Tumor Resection,TCGA-44-6774-01A,3cd897bd-893e-4497-b9a5-56141816cff4,80f7616d-b100-45a1-92c5-e804690ccbd6,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-44-6775,44,,,,No,Tumor Resection,TCGA-44-6775-01A,bbea4239-0ce8-4540-8818-d73d076b3aa6;beb3712d-76e3-4c3a-becb-c94048ea8a7f,08072e4f-0861-4fc6-90d2-21624660541f;754193ef-252a-4e6e-a409-fd18e5c204f8;c9bc7ccd-e3e7-417a-beca-c1ed91c33975;f1bb87b4-6856-4c85-801d-7faa0de441fd,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6776,44,,,,No,Tumor Resection,TCGA-44-6776-01A,736227d9-3cee-40ed-bdec-0e88968ef179,663280fe-02ec-4470-b033-3f45b7364c6a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6777,44,,,,No,Tumor Resection,TCGA-44-6777-01A,5f4fa91b-489e-4ac9-b685-53952f77bd7a,9b2cf63c-3857-4696-a6a3-dbe92f447ab0,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6778,44,,,,No,Tumor Resection,TCGA-44-6778-01A,c5a1245e-f3c5-4f42-afd6-9b12f01a6445,b54e06a8-fda6-4b84-bc02-b05c3c21b27c,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-6779,44,,,,No,Tumor Resection,TCGA-44-6779-01A,254bed99-398d-4c34-a804-67516d257e70,4cd60a72-9deb-4866-8592-01c27f2e83ea,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7659,44,,,,No,lobectomy,TCGA-44-7659-01A,0737eb23-c066-4522-8f5c-dbb4b3b516b0,844c8278-f3a1-491a-8b86-8db2523d662b,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7660,44,,,,No,lobectomy,TCGA-44-7660-01A,d52fa71c-9f59-407e-8481-d0ac47ba88b2,54549144-9502-409c-bb87-d8eedff5c343,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7661,44,,,,No,lobectomy,TCGA-44-7661-01A,906a6a3f-91ce-4433-9a0d-e010a61782f0,28b17e7d-8b8b-42c4-acc7-9397f52c1773,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7662,44,,,,No,lobectomy,TCGA-44-7662-01A,ea47f0f6-aad1-4149-afb6-2026f64935f5,060badaa-6432-4366-a372-f42985923d07,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7667,44,,,,No,lobectomy,TCGA-44-7667-01A,89bf9c33-c1b4-4786-821f-802cf36eed43,67a6c7e0-baab-44e0-8f2f-c832a78b2add,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7669,44,,,,No,lobectomy,TCGA-44-7669-01A,9ffe8343-d98f-4c5f-b29a-cbcbdac0c008,8c1e1479-7719-4391-b758-89526fe6bb26,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7670,44,,,,No,lobectomy,TCGA-44-7670-01A,c69e8ef1-57a7-439a-9b05-66f14b019322,02c37aa1-ff1e-4548-ace1-0953351e6d01,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7671,44,,,,No,bilobectomy,TCGA-44-7671-01A,1a4c524e-8e75-436e-8ccf-cce6ae3d6eb3,e5c91e83-ea12-440d-a64c-0536b76fc20a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-7672,44,,,,No,lobectomy,TCGA-44-7672-01A,475fdbbb-3d3a-4d56-8d0e-34dfb8cb6346,1309f4e1-0533-4d1c-aefb-1657da687007,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-8117,44,,,,No,lobectomy,TCGA-44-8117-01A,e6543906-a4e3-447c-8040-310979304204,f8a15a3a-3de9-4d52-8db3-c4c8eed7d188,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-8119,44,,,,No,lobectomy,TCGA-44-8119-01A,e585878b-98af-4e3f-b03c-6b5a4e7a202c,cbb774df-457d-4346-83fd-c4222929906e,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-8120,44,,,,No,lobectomy,TCGA-44-8120-01A,78d70b30-8812-4802-bca7-f1b8135b9cbd,fcf33ad4-4fb7-4b0b-ad48-b195a9e5181f,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-A479,44,,,,No,right upper lobectomy,TCGA-44-A479-01A,850bb68e-cea7-4d66-b044-24dbef74e255,8c4c0cde-1001-4581-be34-e70690f2b57c,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-A47A,44,,,,No,right upper lobectomy,TCGA-44-A47A-01A,2bbe47a1-f055-43e7-94d3-06aafb5af6e8,2baaf2a0-99ab-4e08-b408-0ec354dae20f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-A47B,44,,,,No,right upper lobectomy,TCGA-44-A47B-01A,ca34be5f-799c-4df4-af91-ec8a9e958d6c,9aed36b2-ad1b-489d-b953-f1788c85d637,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-A47F,44,,,,No,left upper lobectomy,TCGA-44-A47F-01A,,,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-A47G,44,,,,No,right upper lobectomy,TCGA-44-A47G-01A,38ec487d-0a4a-4287-9c14-4bfdb959b402,c05b85da-cbbf-4bd5-a253-449272fd61a8,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-A4SS,44,,,,No,Tumor Resection,TCGA-44-A4SS-01A,de18a680-86a5-4319-a332-42227d490aa5,a73e30b7-55b7-4465-9132-4bfadfcaf372,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-44-A4SU,44,,,,No,wedge resection,TCGA-44-A4SU-01A,5caf3127-967f-4d07-b49d-7126728e2048,94654125-5390-4d38-9c65-93c24c8268ce,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4486,49,,,,No,Tumor Resection,TCGA-49-4486-01A,313f5ae9-bbea-41d6-82d5-9242b2610d91,740953ea-eeb5-4052-9385-28527d26fc4e,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4487,49,,,,No,Lobectomy,TCGA-49-4487-01A,42be8d70-f8a0-49ea-94a9-58e320337843,f6d87a44-2ad8-42e6-aeae-f14e1c584b3a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4488,49,,,,No,Tumor Resection,TCGA-49-4488-01A,e824e07e-86cd-43eb-8f36-c60f36194f3c,f13e461b-ed6d-4fdd-a360-70264d873f85,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4490,49,Stage IIIA,4th,No,No,Tumor Resection,TCGA-49-4490-01A,2f2cc9dc-1d0a-4302-b674-02d56c259ff3,b57794b8-77dd-42a3-931b-5ca6e6ca3030,[Not Available],[Not Available],p.L858R,,L858R,matched_rna_and_dna
+TCGA-49-4494,49,Stage IIIA,4th,No,No,Tumor Resection,TCGA-49-4494-01A,3c0ce8a7-a730-4f1a-9e03-335b3e36849b,88dd94aa-b147-44d9-9a20-f5ee3e0e99c8,[Not Available],[Not Available],p.L858R;p.T790M,gdc_pon,other_or_uncertain,matched_rna_and_dna
+TCGA-49-4501,49,,,,No,Tumor Resection,TCGA-49-4501-01A,8b55c916-963b-41d6-b7ce-7e8ccf958c80,e07a5517-ab7e-4367-971b-7719c3273a1c,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4505,49,,,,No,Tumor Resection,TCGA-49-4505-01A,b91d8293-6331-4f76-98f0-335ebce83539,9f4fa07e-188c-40a4-9c26-a5cca27767b4,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4506,49,,,,No,Tumor Resection,TCGA-49-4506-01A,614afd6a-05ff-4914-896c-3ac4280e510d,8dc53ea5-9b08-4355-b68c-3c145730986b,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4507,49,Stage IIIA,,No,No,Tumor Resection,TCGA-49-4507-01A,43b8c3f7-2d0b-4020-807d-b7386825ecc0,3015eea2-632f-4290-99eb-76e8d88a14f2,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-49-4510,49,,,,No,Tumor Resection,TCGA-49-4510-01A,951f2356-17f4-4f4f-a8ec-855c7e93dce1,0da50c40-ffa7-4bfc-8e87-02d456940500,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-4512,49,Stage IIIA,6th,No,No,Tumor Resection,TCGA-49-4512-01A,e20ecad8-f22d-4e2d-99af-bc1be98c5128,42a46e5a-09e0-48ae-85e4-8dcc09785753,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-49-4514,49,,,,No,Tumor Resection,TCGA-49-4514-01A,85c794c1-3fd0-4a10-a613-9db7eff3c78f,aa1fcf91-1c88-4aba-9180-18195cbaec6e,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-6742,49,,,,No,Tumor Resection,TCGA-49-6742-01A,a03c9de0-7526-4942-8a7a-5fe03ea191f6,581a1ac5-d35d-4b74-af64-e81dac8b46d9,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-6743,49,Stage IIIA,7th,No,No,Tumor Resection,TCGA-49-6743-01A,e9d3cac1-3a16-4e21-8fe8-a4944ce82cb8,2261346f-f46d-4137-8739-a2b97855b1b3,[Not Available],[Not Available],p.G652=,,other_or_uncertain,matched_rna_and_dna
+TCGA-49-6744,49,,,,No,Tumor Resection,TCGA-49-6744-01A,1876b908-e911-464f-be23-2b4eae0a43b6,047c7c3b-0baa-41fe-91c7-e3c59a55bdc3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-6745,49,Stage IIIA,7th,No,No,Tumor Resection,TCGA-49-6745-01A,9db8b103-5f3a-439b-993c-14879744c30a,15ec8bbf-d413-482f-93c1-4e6ada012b45,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-49-6761,49,Stage IIIA,6th,No,No,Tumor Resection,TCGA-49-6761-01A,5b99d571-43d2-4d26-9a3b-0a299a0ce048,5405e8df-5f13-4c92-bdcc-d7a7a81c3911,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-49-6767,49,,,,No,Tumor Resection,TCGA-49-6767-01A,38cc1ced-6874-4aed-ab73-8c6344564cd6,06ce81ad-a9fd-4f9c-9c7e-1ddbd8ec9d29,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AAQV,49,,,,No,Tumor Resection,TCGA-49-AAQV-01A,d05a80fc-d08a-47df-b7cd-0172b9977d46,68d530f4-0421-44fa-bf5b-6140a19d35a6,YES,Exon 19 Deletion,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AAR0,49,,,,No,Tumor Resection,TCGA-49-AAR0-01A,cc640c34-516e-4cd8-a32c-d6f9b856696d,272f8df5-b85b-4fa9-b3ad-336c028d761a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AAR2,49,,,,No,Tumor Resection,TCGA-49-AAR2-01A,e37ffff5-f795-4ca9-b46b-f59344db48af,6f30cf5c-d490-4bd2-bad1-37e18979888a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AAR3,49,,,,No,Tumor Resection,TCGA-49-AAR3-01A,842cb3d6-6ca5-4924-a7bb-98720352b548,9771081f-8e15-4df0-b25c-1c03c4a89ba6,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AAR4,49,Stage IIIA,6th,No,No,Tumor Resection,TCGA-49-AAR4-01A,3ceb828a-3612-46e8-89c5-397cb20e5356,e9b5f716-ee0e-46d6-a4ca-e2b9003a436a,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-49-AAR9,49,,,,No,Tumor Resection,TCGA-49-AAR9-01A,1bcb7da3-a08e-4f9d-a960-fe7bdfe4222c,854db6d2-83a0-4c8a-9223-d955b6390f9f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AARE,49,,,,No,Tumor Resection,TCGA-49-AARE-01A,4089d037-ab25-47a6-be68-19742473cbc6,4c7b3b93-be85-483e-b423-c8ca6372c2b0,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AARN,49,,,,No,Tumor Resection,TCGA-49-AARN-01A,119e7a6c-7fd1-4a2d-bfdc-35cb13d39414,c353ee74-c8e3-4984-974c-0cf3b8e59c3c,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AARO,49,,,,No,Tumor Resection,TCGA-49-AARO-01A,3ca2ec6c-4134-4595-9c5e-68c886d3aa1c,e3ceae3d-740d-429c-9627-6d6a6ec77947,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AARQ,49,,,,No,Tumor Resection,TCGA-49-AARQ-01A,82a68e91-48cc-400b-8520-4abcbff1a163,93453505-82df-4ab7-9c06-e100156891e2,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-49-AARR,49,,,,No,Tumor Resection,TCGA-49-AARR-01A,05fa4573-6ca5-40dc-a48b-ec847b7c58ad,486638dd-8f27-41f1-b922-a8af2521204c,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-4B-A93V,4B,,,,No,Tumor Resection,TCGA-4B-A93V-01A,dcff773b-20f4-4c90-9a3f-78ef2e0f484e,59339970-dcc3-4b6c-bce5-cb6448170c1b,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5044,50,Stage IIIB,5th,No,No,Tumor Resection,TCGA-50-5044-01A,db61f20e-e44a-4992-a9f6-b54fc2dedfb6,c1b30b2d-d92e-4d52-90f1-846bf9f5dba9,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-50-5045,50,,,,No,Tumor Resection,TCGA-50-5045-01A,e4bb1f41-bf42-43f3-aba5-98f3a02a7e03,7fa9482e-04e2-4a9d-b245-ed37eb5d0ba1,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5049,50,,,,No,Tumor Resection,TCGA-50-5049-01A,3361d7bc-344b-44b2-97bd-ac0dc79b221f,3c95d846-6ef5-4810-a389-7444d4873fef,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5051,50,Stage IIIA,6th,No,No,Tumor Resection,TCGA-50-5051-01A,929473bf-434c-438e-b16c-c34bfb0b98ea,99f5aa40-a043-420d-9ec8-9f7f1a420376,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-50-5055,50,,,,No,Tumor Resection,TCGA-50-5055-01A,fdcad604-c1b4-40ff-a652-3c1e5fe5f9a1,c637fff5-ea5c-4339-948a-269ff75d1899,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5066,50,,,,No,Tumor Resection,TCGA-50-5066-01A,cb6a3198-2662-4150-bee9-51b692968209,3fce5f60-2af0-4b06-bc86-800f42d8e33e,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5068,50,,,,No,Tumor Resection,TCGA-50-5068-01A,6d4fc521-df92-4d04-8118-d363ac31bfa8,5eb83ba5-23cf-4a7e-b674-00191ffd8a8e,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5072,50,Stage IIIA,6th,Yes,"Yes, Pharmaceutical Treatment Prior to Resection",Tumor Resection,TCGA-50-5072-01A,148c1368-6302-4daf-b389-2c92f5da0529,009254a2-ea81-4c76-8044-7267a9f81364,YES,[Not Available],,,not_evaluated,pretreatment_not_confirmed
+TCGA-50-5930,50,Stage IIIA,5th,No,No,Tumor Resection,TCGA-50-5930-01A,df504497-a30e-4a11-a62f-dcb46e741dfb,d3d61acb-c135-4631-acec-8d4031093a70,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-50-5931,50,,,,No,Tumor Resection,TCGA-50-5931-01A,69933ac8-e7a7-43b6-8231-2ecb35f88d52,8ebd754b-e02d-4b3e-b5bf-adb55191ccfc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5932,50,,,,No,Tumor Resection,TCGA-50-5932-01A,b080156e-0711-42f5-83c7-a34de25cbba9,5d69f35d-6cb6-43a1-a62a-85344ac5ea7f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5933,50,Stage IIIB,5th,No,No,Tumor Resection,TCGA-50-5933-01A,a412b415-0692-4adf-8447-067ad69913d7,0c4b4e72-abfc-4f2c-b2d8-cfa019c0f548,[Not Available],[Not Available],p.P753=,,other_or_uncertain,matched_rna_and_dna
+TCGA-50-5935,50,,,,No,Tumor Resection,TCGA-50-5935-01A,d3d249ab-0483-4e9c-99f3-07afb5b6dabc,800af215-08e1-4911-9976-5c50cadbffa5,YES,Other,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5936,50,Stage IIIA,6th,No,No,Tumor Resection,TCGA-50-5936-01A,055fcce9-7448-4a16-ad18-d235dac7ce97,fa1256ab-223b-4af0-90d1-6cd404fcb585,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-50-5939,50,,,,No,Tumor Resection,TCGA-50-5939-01A,8148f34c-1ddd-454a-8761-8b76e97e8534,72c46029-bf04-4eda-a7ea-cc7242253294,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5941,50,Stage IIIA,7th,No,No,Tumor Resection,TCGA-50-5941-01A,27450388-ffc7-4812-b5b4-9819b0a74a0b,e2c19b73-08e1-4dde-bfa3-a97313c2051c,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-50-5942,50,,,,No,Tumor Resection,TCGA-50-5942-01A,361e4878-4535-499d-9987-7295a078bbee,3e44a213-5858-411a-80be-23104fb8066f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5944,50,,,,No,Tumor Resection,TCGA-50-5944-01A,36e8195f-72b1-4d87-9be5-a487689aba5e,f4105ab4-e70d-4c92-98a7-6106a3893516,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-5946,50,,,,No,Tumor Resection,TCGA-50-5946-01A,caa4bc15-6e54-4d5e-9d91-c25e800b71b9,cc63c449-f591-4f97-9b72-4f52a103c464,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-6590,50,,,,No,Tumor Resection,TCGA-50-6590-01A,8e510682-b05c-4792-a149-d713db6d082d,17a121d0-95bb-4caa-9472-436d9ea89f11,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-6591,50,,,,No,Tumor Resection,TCGA-50-6591-01A,41e96482-bc24-4a1a-8ef2-8ef4d525ad40,cd44bad1-37f5-4191-8915-7da80c02f565,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-6592,50,,,,No,Tumor Resection,TCGA-50-6592-01A,371fd35f-eb3c-4346-8197-8ecf4c9ce220,c55bd532-2a60-4066-9be0-5f6d1e54cb05,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-6593,50,Stage IIIA,6th,No,No,Tumor Resection,TCGA-50-6593-01A,ce886e9b-2167-486f-8d8a-d4fec39d86c9,463e5386-ef24-48ae-b39c-4c13ab36e6be,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-50-6594,50,Stage IIIA,6th,No,No,Tumor Resection,TCGA-50-6594-01A,f7c8bdd7-48f6-4ecd-a4ae-78ffcb2fb28d,546e44ff-279b-4e74-bb3e-071d408856c9,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-50-6595,50,Stage IIIA,6th,No,No,Tumor Resection,TCGA-50-6595-01A,0e9c2659-4131-4274-b0b4-3e191239f5f3,63b1b642-8519-454d-b81b-5a2ce519e96b,YES,[Not Available],p.G719A;p.S768I,,other_or_uncertain,matched_rna_and_dna
+TCGA-50-6597,50,,,,No,Tumor Resection,TCGA-50-6597-01A,f6582ef5-5f6d-41d7-850a-614257c9e3b2,b4d95448-280a-432c-adc2-c04dfd8944a2,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-6673,50,,,,No,Tumor Resection,TCGA-50-6673-01A,404b3699-4707-49aa-b0d2-a0999bbd48e6,ce45d80b-ae25-4619-9f31-81183ad14a79,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-7109,50,,,,No,Tumor Resection,TCGA-50-7109-01A,e173308d-ac80-4c15-9b0e-e5cb09321a56,cecda4e0-1f1d-4df9-8acd-88eac8c53c25,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-8457,50,,,,No,Tumor Resection,TCGA-50-8457-01A,12c95903-cae1-4f9f-97c7-05ab05f4fd7f,8e0d20ca-4628-4bd1-b8de-db0f29507693,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-8459,50,,,,No,Tumor Resection,TCGA-50-8459-01A,cfac28bf-001d-4db8-942a-d244f93139a7,c8cfc1c7-eba1-44d1-824e-a64c61d071b5,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-50-8460,50,,,,No,Tumor Resection,TCGA-50-8460-01A,3d6cb261-d0c4-4e98-8918-d7d678cb97ae,bc9ea226-6b5d-4214-86f6-e8fa3ae7a564,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-53-7624,53,,,,No,lobectomy,TCGA-53-7624-01A,1120d776-47df-4f72-862e-427d3c44dd43,327fe3d9-a1ba-413e-b37c-b07fc3ca2382,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-53-7626,53,,,,No,Tumor Resection,TCGA-53-7626-01A,f8670621-43a9-491c-81b7-8999ca9975a7,7525468d-9e54-4e92-bc04-a8938966633e,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-53-7813,53,Stage IIIB,6th,No,No,Tumor Resection,TCGA-53-7813-01A,9835daf0-92cc-4237-838d-b122a15aa1f1,f09a0f5c-d15f-40c1-b60a-586f4b4f7701,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-53-A4EZ,53,,,,No,Tumor Resection,TCGA-53-A4EZ-01A,360ebab8-859c-4286-b613-befa0fa306f0,deeee256-b133-4a0b-ac1f-ce9a4e4929e4,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-1592,55,,,,No,Tumor Resection,TCGA-55-1592-01A,b9ac77d6-9a1b-443d-8ef5-e8ef2e3008dd,8a0ad5f7-749a-487d-952a-603ec1a5de50;ad4ea433-b13d-4e71-b2ce-892f9fe33414,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-1594,55,Stage IIIA,,No,No,Tumor Resection,TCGA-55-1594-01A,9ffe0bdc-838e-4715-8fd3-31f032c8f46e,9039f4ee-9316-4c52-bbff-e50b2354adfe;d54ec8e2-d534-4034-a036-d94c67cfd424,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-55-1595,55,,,,No,Tumor Resection,TCGA-55-1595-01A,aabb1f03-8a4e-4d38-b09e-d9b56b5b921c,0a48e132-74fa-456d-a292-a958d9373e3d,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-1596,55,,,,No,Tumor Resection,TCGA-55-1596-01A,e6b0ab3e-2b95-4803-91f8-cfa385fe0386,55b4491c-b3b1-4d28-bd3e-e7fdf6ccb4c5;b21a13b1-96e6-4ba0-b2a4-1e0b5d9faccc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-5899,55,,,,No,Tumor Resection,TCGA-55-5899-01A,7a3f27a9-476d-43e2-abb8-db402f80dfcf,dd5b1acd-5149-4251-829d-111dbcbc1111,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6543,55,,,,No,Tumor Resection,TCGA-55-6543-01A,cb93a89c-f291-4042-a988-0fb1b392e4d7,4b2e43e5-e9c7-478f-ac1c-cc5494b5cc8f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6642,55,,,,No,Tumor Resection,TCGA-55-6642-01A,40e350a6-fda3-43ff-9405-bda7a7c534ae,1005879f-0532-4dac-9b6c-7abeb335c778,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6712,55,,,,No,Tumor Resection,TCGA-55-6712-01A,dba9c344-546c-49db-91df-abd25ae4b0cc,6008513a-7173-4acb-b77d-33218c1275ad,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6968,55,,,,No,Tumor Resection,TCGA-55-6968-01A,883bbed6-0216-48c2-9694-5dba83ce65c7,ca1dcdf4-abd7-4052-9a7e-17f6cf09bff9,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6969,55,,,,No,Tumor Resection,TCGA-55-6969-01A,45d4b468-9089-46fd-8b5e-ad80a5148abd,7e89e242-69ef-4c82-8069-460a36bed8e1,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6970,55,Stage IIIA,6th,No,No,Tumor Resection,TCGA-55-6970-01A,9bf51961-c60a-43df-87eb-a64dae9e4e10,a97a7f5f-1cfb-475e-93f3-aef0583da7ea,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-55-6971,55,,,,No,Tumor Resection,TCGA-55-6971-01A,d72c21fe-ff33-4f1e-a138-420968f1daf4,99eeb9be-e2d0-48e3-9940-daf1aee705e4,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6972,55,,,,No,Tumor Resection,TCGA-55-6972-01A,68b00cb6-4335-4c64-a3e0-0c29ed574480,3acb8ab8-4863-4b12-a02c-4e4ef7e38f84,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6975,55,,,,No,Tumor Resection,TCGA-55-6975-01A,385d903b-bab4-4c2e-8334-3a304d1a56fa,358c3717-fbaf-4d29-abe1-3a64e3f95880,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6978,55,,,,No,Tumor Resection,TCGA-55-6978-01A,deddc259-f962-468a-bfcf-60da1e695833,a6c2020b-da2b-41bc-bfa8-74a299a9ddb2,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6979,55,,,,No,Tumor Resection,TCGA-55-6979-01A,765f26d4-120a-459d-90c7-74a8532b407c,d2fe8d87-dd55-42c9-bacf-5e5b6938f96f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6980,55,,,,No,Tumor Resection,TCGA-55-6980-01A,4b11527c-fb98-4ad4-aaac-6f0c6c1d185c,df9d3002-d7e2-4134-9fe0-622601e81127,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6981,55,Stage IIIA,6th,No,No,Tumor Resection,TCGA-55-6981-01A,a777fb14-4498-4f32-bccb-1e8521567302,fbee4520-dde8-431b-8e7d-62ea26097dd7,NO,[Not Available],p.L747_T751del,,exon_19_deletion,matched_rna_and_dna
+TCGA-55-6982,55,,,,No,Tumor Resection,TCGA-55-6982-01A,5c32fbb8-55ee-4bc9-a0db-d8ac0b04bdc4,059df941-5be5-4118-a3ce-03b8eda4d9e4,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6983,55,,,,No,Tumor Resection,TCGA-55-6983-01A,26c96b62-02b6-4108-9a2d-bec3d880db2a,26d7b691-e994-4667-a0d9-38f1bb86e484,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6984,55,,,,No,Tumor Resection,TCGA-55-6984-01A,09296d1f-9877-438d-96d8-7b4cc52940dd,d413c741-61a3-4635-9873-ca37b12af6c4,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6985,55,,,,No,Tumor Resection,TCGA-55-6985-01A,40dba5d9-ce2e-483b-b4a7-19fbca8158e5,7fd0843f-92c9-4e4f-b75e-d351758a2070,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6986,55,,,,No,Tumor Resection,TCGA-55-6986-01A,ad6ae9d2-c6f5-4686-9b3c-45ea130493f3,5282f995-7763-4acb-aa70-99e1d8f27272,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-6987,55,,,,No,Tumor Resection,TCGA-55-6987-01A,1860869f-ecb5-43ae-9714-328ff5748c2a,a1db85df-3a19-415e-a683-113cf66f5e1c,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7227,55,Stage IIIA,7th,No,No,Tumor Resection,TCGA-55-7227-01A,47fc2fd2-84ce-49e2-8481-407d7a639042,78e931f1-010b-4321-9b21-f60fa0f95f06,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-55-7281,55,,,,No,Tumor Resection,TCGA-55-7281-01A,7f67633b-3eba-4891-94aa-b3e38f6927ae,f81ec158-a3c2-4ec6-bc47-5bb39e297ad9,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7283,55,Stage IIIA,7th,No,No,Tumor Resection,TCGA-55-7283-01A,cce2b6af-bff9-4ad0-805d-b32aa6fae985,14634f3e-3e1a-45db-8f70-0861a361b6aa,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-55-7284,55,,,,No,Tumor Resection,TCGA-55-7284-01B,75719c78-9935-40e0-bd30-1f8eec34badf,b248ecb0-657d-4437-9b9e-0a9ce1c46990,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7570,55,,,,No,Tumor Resection,TCGA-55-7570-01A,334cc9fa-3e9b-4462-b84d-dc595e89d537,80033295-4cbb-4276-80a1-0cdebf93fbd6,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7573,55,,,,No,Tumor Resection,TCGA-55-7573-01A,4f00f94a-f0db-4840-a230-3bc9866bc184,6d565875-6f49-4f18-9f4b-eb35996e0478,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7574,55,,,,No,Tumor Resection,TCGA-55-7574-01A,d3986831-ba2a-4a25-8eb0-b074cbd7edac,6675f6b0-85f2-4520-aa9a-b1701b23736a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7576,55,,,,No,Tumor Resection,TCGA-55-7576-01A,458042ad-bec8-4433-80da-70f517a440f7,e87a5ce4-3ac2-49db-80cd-1b0cec1a49bd,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7724,55,,,,No,Excisional Biopsy,TCGA-55-7724-01A,69e97c5b-4c8a-4710-a0f6-48ebfd917f5a,fd460fa4-1c27-4f4f-ba40-6e0bc0857bd5,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7725,55,,,,No,Tumor Resection,TCGA-55-7725-01A,6ac6539b-76a3-4b1c-8da3-6d621308454a,c85e7461-3613-4c69-bf55-aa8e8fe191ad,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7726,55,,,,No,Tumor Resection,TCGA-55-7726-01A,9711a58c-08fc-428f-93a1-3d3db7df213e,adf60d7b-0e7c-464f-898f-bb87faee018b,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7727,55,Stage IIIA,7th,No,No,Tumor Resection,TCGA-55-7727-01A,3563bce2-6547-4081-883e-1e7e498c83be,c75ce350-402d-4d1e-959e-e7a62c83f6c3,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-55-7728,55,,,,No,Tumor Resection,TCGA-55-7728-01A,a43e0f24-382c-431f-9bdb-94b3fa5c52a1,0b5ce87e-670e-465e-a886-0d950281e275,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7815,55,,,,No,Tumor Resection,TCGA-55-7815-01A,5ecf82a3-8658-4a64-a14c-fc5d1d6f56f8,9c3fc5a7-5dd1-4eb5-bce8-bafa31ed0ae2,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7816,55,,,,No,Tumor Resection,TCGA-55-7816-01A,215f38d1-a17c-4189-97f6-ae20361b0f3f,3e4e26b2-ee75-4349-80c4-7ad68b2e4e8b,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7903,55,,,,No,Tumor Resection,TCGA-55-7903-01A,ae037177-0902-4c94-8e3c-632e240d3945,b20b84a2-0052-435c-ac00-74300e76519d,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7907,55,,,,No,Tumor Resection,TCGA-55-7907-01A,94d8b11e-0198-4f40-987a-44691b3b03fa,f47a40cf-68d7-41db-94dd-d234416fc39f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7910,55,,,,No,Tumor Resection,TCGA-55-7910-01A,b5b3c685-304f-4279-904a-c86c18f61576,b3778951-657a-4b5b-8820-f115c0969dc3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7911,55,,,,No,Tumor Resection,TCGA-55-7911-01A,eeacf4ac-09cf-41a8-8066-c38a173e61b4,fce00398-a6be-4c15-80d3-f9fd3c7c5056,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7913,55,,,,No,Tumor Resection,TCGA-55-7913-01B,a0fce6cc-a525-4970-82b7-8512bb0708b3,a2a5eafe-27be-4d43-b8e6-8a6af772841f,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7914,55,,,,No,Tumor Resection,TCGA-55-7914-01A,2e5071ce-d8cf-46e5-9cc0-91353f0d643c,7cc6c97b-1e0d-497e-9d18-fce6c24fb7dd,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7994,55,,,,No,Tumor Resection,TCGA-55-7994-01A,69a379e5-c8ba-43ed-b267-bad111c851fb,03add666-b87c-414c-8695-5667f3b599c1,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-7995,55,,,,No,Tumor Resection,TCGA-55-7995-01A,754343b4-f9f5-478a-a076-2791b8857c3e,d61d17d6-916d-4f9e-b2bc-d878ccfad1c6,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8085,55,,,,No,Tumor Resection,TCGA-55-8085-01A,74b6cce1-6a5b-4f86-8f41-d842106bfe8f,0d7c5d18-2f64-4313-b8dc-e7a492269744,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8087,55,,,,No,Tumor Resection,TCGA-55-8087-01A,a4c14abb-5b10-41df-9da5-39f1ee194b7c,a75e3445-1617-494d-ac38-71e781f0f1c7,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8089,55,,,,No,Tumor Resection,TCGA-55-8089-01A,8af996d7-2c5e-4d17-b1a5-8751f4784eba,b3e2dcfc-552c-41fc-855b-b7e7e1019df0,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8090,55,,,,No,Tumor Resection,TCGA-55-8090-01A,2f6e63bb-17bd-4b53-8666-45c7159aa1f4,ef78dde5-6e3d-45f9-ae5c-59b2ccdd867d,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8091,55,,,,No,Tumor Resection,TCGA-55-8091-01A,3e752bb7-c91d-46f8-ba39-a40e26357b4d,7e4813e1-b5eb-4b90-8393-e60f44a50783,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8092,55,,,,No,Tumor Resection,TCGA-55-8092-01A,133bfadb-ed2e-4b10-a5bf-46d31ade6dd4,035231ec-5900-4d97-a10f-e39bd2c932fc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8094,55,,,,No,Tumor Resection,TCGA-55-8094-01A,51ec5a15-11e8-435a-a3e0-2a99690309b9,ed127c0c-4eea-4685-8ccf-b4706cab0dfa,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8096,55,,,,No,Tumor Resection,TCGA-55-8096-01A,18be89fe-3383-45a2-9c0e-b1246e88c82d,51371120-76d8-4bd2-857d-2bc06c574ad6,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8097,55,,,,No,Tumor Resection,TCGA-55-8097-01A,87b1a89f-591c-4d6b-929d-2eae2951740e,253c1afc-931d-412c-8f2b-d1f9e466e6ed,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8203,55,,,,No,Tumor Resection,TCGA-55-8203-01A,c96036a1-2f21-47fc-a5ea-54389bf26502,267967f3-55ab-4d6c-8fc0-967caeb246ff,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8204,55,,,,No,Tumor Resection,TCGA-55-8204-01A,76ac1fee-bf40-463f-a4d8-cb9affe0e7c5,fc12fe01-bdd0-48c2-865e-35717f1c4c79,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8205,55,,,,No,Tumor Resection,TCGA-55-8205-01A,c79162f6-be6e-46b1-aca7-438423fed6c3,ec50aaca-7d12-4c2e-80ad-17b8d5f37521,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8206,55,,,,No,Tumor Resection,TCGA-55-8206-01A,901c6ff1-19bf-48d8-894d-766f1995a916,a0da73e8-15b2-4fa5-b3b5-6e875f2aa960,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8207,55,,,,No,Tumor Resection,TCGA-55-8207-01A,7c802f6c-03bd-4612-835f-c82f6b8f2137,bbf4c985-1565-421f-9dbb-89cd9a1c40e2,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8208,55,,,,No,Tumor Resection,TCGA-55-8208-01A,87b32d0a-6e9c-466d-a563-688142d3df95,9dfce856-565c-41d9-a89f-0a6654675fba,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8299,55,,,,No,Tumor Resection,TCGA-55-8299-01A,2a7831f2-aa57-4e6f-92b3-0a7a727d5637,0fc27300-1278-4615-9e67-c569939f294e,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8301,55,,,,No,Tumor Resection,TCGA-55-8301-01A,5fa5664e-daf5-4082-8d39-703a5d650e43,51fa21b0-c1aa-4509-8957-4db955a9bcff,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8302,55,,,,No,Tumor Resection,TCGA-55-8302-01A,b5df8e57-5822-4192-a4a4-398d11e9d968,7c66bb58-dc9f-4682-815d-d253f23a0283,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8505,55,Stage IIIA,7th,No,No,Tumor Resection,TCGA-55-8505-01A,f8d97584-0c4f-4bb1-b4a7-77d87aabc852,,[Unknown],[Not Available],,,not_evaluated,missing_matched_rna_or_dna
+TCGA-55-8506,55,,,,No,Tumor Resection,TCGA-55-8506-01A,f51ce896-53bf-4f3b-ac5f-a499b84a7add,ad708c2d-e1b7-4e08-be32-b71c26310c41,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8507,55,,,,No,Tumor Resection,TCGA-55-8507-01A,3976128b-36ba-4bf0-8121-867e89aba2c9,f1a6c1a4-c8f9-4ed6-9df0-85e7d5c2eadf,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8508,55,,,,No,Tumor Resection,TCGA-55-8508-01A,9f1c581d-42a9-4067-8b91-5d309457b5e8,9d25e327-9311-47b1-aeba-9797e2a3e818,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8510,55,,,,No,Tumor Resection,TCGA-55-8510-01A,da428df4-37ee-43d6-9090-7b94d67968e9,e1a1d03d-5947-4489-81a5-ac3ddfc18fe0,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8511,55,,,,No,Tumor Resection,TCGA-55-8511-01A,4b2e6f07-59e6-47c0-85ea-1e73f3354a01,b7950351-3e23-423f-b59d-4a3a0d411fa9,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8512,55,,,,No,Tumor Resection,TCGA-55-8512-01A,c7ee3fa6-4a2f-4824-a098-91ce6c1223c3,0d970f54-4b95-42c1-8349-2b48e74840df,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8513,55,,,,No,Tumor Resection,TCGA-55-8513-01A,593e91b8-cbcd-4dbf-95ed-9dce881a430b,1feeceed-eebc-4e63-a927-967957966279,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8514,55,,,,No,Tumor Resection,TCGA-55-8514-01A,44964e02-9283-4a48-a9e4-006a75d4120e,32f5e290-97c3-4945-9eb5-2448aaebd9c0,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8614,55,,,,No,Tumor Resection,TCGA-55-8614-01A,d2436cea-20c9-4c32-98d3-61eb445865be,c07a4a7f-47d3-4049-a447-4307054bc24a,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8615,55,Stage IIIA,7th,No,No,Tumor Resection,TCGA-55-8615-01A,4c2a4d47-67dd-4c12-8f3b-1c55eb6fd00e,085615ac-a63a-4092-81c6-7763dfc548a0,[Unknown],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-55-8616,55,,,,No,Tumor Resection,TCGA-55-8616-01A,927beddd-e0e7-4695-b744-79f27519389e,f9337f7b-8de7-4bbf-b999-11897ddf1156,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8619,55,,,,No,Tumor Resection,TCGA-55-8619-01A,b5c6258a-8591-4f96-81d5-8ecc931b57a8,6a1c704a-961a-4fe9-842c-620227b5c785,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8620,55,,,,No,Tumor Resection,TCGA-55-8620-01A,0c212a58-9a27-4850-bb22-540502e893dc,68b6cec2-1bbc-40c4-a374-e27915b124af,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-8621,55,,,,No,Tumor Resection,TCGA-55-8621-01A,8b26e78c-f162-48fc-8c1b-9628baa3ca62,ca656ad9-cb41-490a-9f6e-3b308b640a94,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A48X,55,,,,No,Fine Needle Aspiration,TCGA-55-A48X-01A,b06a3383-3a16-4f91-91c4-71cad60dae4b,debfd306-2fa3-4675-a9a0-dd4db98010a9,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A48Y,55,,,,No,CT guided core biopsy,TCGA-55-A48Y-01A,8d308359-6f2a-4c2a-a2e7-b1a3b8d79de9,ad79d2d6-8895-4d5a-9293-bd019d9ceed2,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A48Z,55,Stage IIIB,7th,No,No,Fine Needle Aspiration,TCGA-55-A48Z-01A,bae11f13-84a4-4fe3-b9e4-9d48b74896af,70684d97-4512-4674-ae09-1854b97f7923,YES,Other,,,not_evaluated,resection_not_confirmed
+TCGA-55-A490,55,,,,No,Fine Needle Aspiration,TCGA-55-A490-01A,864c2830-c699-433c-bcba-20f0c692854a,d5b4b475-d12a-4c25-a245-3cf01322d0d5,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A491,55,,,,No,Tumor Resection,TCGA-55-A491-01A,987832ae-aab4-430f-abc1-8783736fbe69,772f526f-f372-485c-a15b-4837826c1446,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A492,55,,,,No,Tumor Resection,TCGA-55-A492-01A,0ece8b9b-d1c3-4f03-b70d-6bc06c6f52ce,32b9c4d4-be15-4693-9881-fcb35c781264,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A493,55,,,,No,Tumor Resection,TCGA-55-A493-01A,af2c7fc6-003d-4c41-bba5-95a005699a57,4e44c528-4c1a-4707-984f-a976c433628f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A494,55,,,,No,Tumor Resection,TCGA-55-A494-01A,4c37a5fe-812f-42ac-aa56-259b31df6894,14e8ffd2-f531-4120-87f8-82f33d934692,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A4DF,55,,,,No,Tumor Resection,TCGA-55-A4DF-01A,023a34d9-c000-4053-b695-5b984b4a6fc1,5cf7ffbe-9065-4f37-a1ca-b5df87434265,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A4DG,55,,,,No,Tumor Resection,TCGA-55-A4DG-01A,3baa9c28-dfb3-4ec3-9e3c-1d2f1421b00f,c551e781-f69d-4cd8-b85f-41e6f50e7ebe,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-55-A57B,55,,,,No,Tumor Resection,TCGA-55-A57B-01A,aca8bace-37c5-4ec0-958c-13907ae97d1f,a042668f-e877-4eee-9540-f14ded1fed45,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-8394,62,Stage IIIB,6th,No,No,Tumor Resection,TCGA-62-8394-01A,7f827e47-e374-4c0e-8fec-b53018bfad03,06c8f74d-21ff-43ff-b921-a364f8010b42,NO,[Not Available],p.L858R,,L858R,matched_rna_and_dna
+TCGA-62-8395,62,,,,No,Tumor Resection,TCGA-62-8395-01A,37fe51a0-c056-492e-b0c5-eb0502d73416,edf20538-8946-4b5d-963a-c6e86b8ff11e,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-8397,62,,,,No,Tumor Resection,TCGA-62-8397-01A,bca264e4-3883-409f-ad4e-f56f81c7c93e,683b789b-dd99-4358-abb1-d345ddaf7cbb,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-8398,62,Stage IIIA,6th,No,No,Tumor Resection,TCGA-62-8398-01A,76cc364e-8214-4a17-8083-9ea80e74c400,e2b7b02a-9b6b-43cc-a430-f18b565e8a20,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-62-8399,62,Stage IIIA,6th,No,No,Tumor Resection,TCGA-62-8399-01A,cc481383-4ebf-410c-8dd7-ef0b117bd035,0121a6c3-c7ae-4619-b07a-27bb28541478,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-62-8402,62,Stage IIIA,6th,No,No,Tumor Resection,TCGA-62-8402-01A,ab24be1b-969c-48f2-bc98-8b89bc719b4c,b22cb1a6-e0f7-46b2-8067-e9117e5004d4,YES,Exon 19 Deletion,p.E746_A750del,,exon_19_deletion,matched_rna_and_dna
+TCGA-62-A46O,62,,,,No,Tumor Resection,TCGA-62-A46O-01A,63a884f4-0d20-4cb5-b485-72e066b6490f,6a8c1df6-1e97-42ba-9cf6-429307324d55,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A46P,62,,,,No,Tumor Resection,TCGA-62-A46P-01A,0869efb9-b167-45af-8b2c-67433e39baad,5d5b01de-1a15-4783-95c4-8774a291ce37,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A46R,62,,,,No,Tumor Resection,TCGA-62-A46R-01A,12272d02-341e-43a2-aa23-7232a8dde730,b29ecd20-c063-4a22-8ea0-dc1c42fe9232,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A46S,62,,,,No,Tumor Resection,TCGA-62-A46S-01A,85feefbe-6aad-430b-a882-c71e4a5d1e07,28689bdd-855b-43f4-b8da-fc625b8321a9,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A46U,62,,,,No,Tumor Resection,TCGA-62-A46U-01A,fb60fc57-836c-42e1-bc96-042b82d1a878,1f48e22d-25c6-4df2-82fb-3aa8748f185b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A46V,62,,,,No,Tumor Resection,TCGA-62-A46V-01A,fd52d8a9-e044-4f17-861a-9780752b20ee,97982caa-ba03-49c0-a7f9-0b9baadab62a,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A46Y,62,Stage IIIA,6th,No,No,Tumor Resection,TCGA-62-A46Y-01A,b45e937f-da60-4259-8fa2-e64ee4fdbe95,a37b6c13-f8e1-4cfb-916d-72eb2d117c03,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-62-A470,62,,,,No,Tumor Resection,TCGA-62-A470-01A,51f545d2-3da2-46c1-9ed4-204133701dad,dedaef8d-74fa-4e98-9d81-5ee7e50e4398,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A471,62,,,,No,Tumor Resection,TCGA-62-A471-01A,03680aea-84a2-4775-bb9c-24f8c5907247,ab6c6851-eef1-409a-9de6-d566cbfd31a1,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-62-A472,62,,,,No,Tumor Resection,TCGA-62-A472-01A,7666bfbe-6803-4b5d-b3b4-e9069fc4bea5,050b0844-ba9b-4257-8f83-f68f054f67ab,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-1676,64,,,,No,Tumor Resection,TCGA-64-1676-01A,a62db40f-4e4f-496c-84ed-ab9500b89757,3ce8a2ab-0b1d-4375-99a6-362fe3c7fbbd;87f38292-1424-4c71-a878-6410ff23e88f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-1677,64,Stage IIIA,,No,No,Tumor Resection,TCGA-64-1677-01A,49453e81-56b8-43b7-b56f-6195038a1142,e0afe821-cb8e-487a-8fe5-92e7f9e3d137,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-64-1678,64,,,,No,Tumor Resection,TCGA-64-1678-01A,82e982fc-138a-48f8-8127-fb20caa019a2,0c088dc0-a88b-4a2b-b063-56ac05cc2e81,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-1679,64,Stage IIIA,6th,No,No,Tumor Resection,TCGA-64-1679-01A,503df94c-0048-4f7b-b957-3f8304be73f0,7c4c42d3-93a5-4222-9d7f-baee2ccb9694,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-64-1680,64,,,,No,Tumor Resection,TCGA-64-1680-01A,505bfb1f-dc96-4f7e-ba2c-8e20eb0e1f6c,5ebaff32-1172-4b1b-bb0d-bf0b71b8c5fd;cf79a7ae-62aa-495c-8b2d-befd3b88cd20,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-1681,64,,,,No,Tumor Resection,TCGA-64-1681-01A,306febc7-f9b2-493a-9520-b9700d0f3e47,0e6f702b-dd24-4d27-87ff-d2dd264c9093,YES,Exon 19 Deletion,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-5774,64,,,,No,Tumor Resection,TCGA-64-5774-01A,db9bab18-a465-445f-a4fd-dc90faa1da6d,268d3f56-e3e4-446b-a783-1af4e5061661,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-5775,64,Stage IIIA,,Yes,"Yes, Pharmaceutical Treatment Prior to Resection",Tumor Resection,TCGA-64-5775-01A,c140ee8e-c45f-47fb-b214-c3c8cdde972e,05ac6fda-3c72-44c9-99c0-2b466ef1c2ab,[Not Available],[Not Available],,,not_evaluated,pretreatment_not_confirmed
+TCGA-64-5778,64,,,,No,Tumor Resection,TCGA-64-5778-01A,cb061496-b611-48bb-9484-c6ca07f9951e,02f8051b-eeba-4da3-a517-b0b92ff4efac,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-5779,64,Stage IIIA,6th,No,No,Tumor Resection,TCGA-64-5779-01A,b817c1a8-7e62-423e-b7e0-eb9136fe0455,f6d4d79d-d385-4efc-a945-c83d419eb827,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-64-5781,64,,,,No,Tumor Resection,TCGA-64-5781-01A,dfc3bc40-b667-4f75-a932-4074c0b0c408,1c932ec8-5d1f-4a48-9dbe-cc61c6dd93bb,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-64-5815,64,,,,No,Tumor Resection,TCGA-64-5815-01A,21285d92-3596-4a82-91ae-a99e22479a3c,bc0056c0-4e36-45ed-9c78-20aa0a0dba7b,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-3770,67,,,,No,Tumor Resection,TCGA-67-3770-01A,67543f50-3821-4723-842d-3924b9a32142,b6b0bda5-6719-4a69-a6b1-725815bfc49f;c2d5187b-f6a7-47c9-b9b8-fd99d5879d1a,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-3771,67,,,,No,Tumor Resection,TCGA-67-3771-01A,29bb005f-53d0-44e6-8626-d6bbe0dba8be,97d1d1f5-8247-4236-bd77-9ffbe40d345d;ebe634ff-b960-4474-8c6c-1451ad866f6b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-3772,67,,,,No,Tumor Resection,TCGA-67-3772-01A,58b3d72d-6cff-4c5c-9317-13d88cd17b79,,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-3773,67,,,,No,Tumor Resection,TCGA-67-3773-01A,269a7c8d-f4d6-4f1a-a85b-874934f214b9,b1211dbb-5d1a-48c2-8ff5-f92a0bbbd232,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-3774,67,,,,No,Tumor Resection,TCGA-67-3774-01A,d00354a6-0cdd-42c0-8d0c-1f87f4fdc843,7d1d4767-656d-4a42-b402-e61f902de293;b2c68d77-2501-4a35-9654-9a96e8cea210,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-3776,67,,,,No,Tumor Resection,TCGA-67-3776-01A,,,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-4679,67,,,,No,[Not Available],TCGA-67-4679-01B,77b2c8e8-d630-4b66-be6e-db594df4e0ec,de00c77e-335d-443d-877e-7e39f17b55ee,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-6215,67,,,,No,Tumor Resection,TCGA-67-6215-01A,edfdd711-4764-43a7-9948-4320dc17b2b1,9d968a88-d8e1-44bb-a72b-caf60dccd001,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-6216,67,,,,No,Tumor Resection,TCGA-67-6216-01A,a5407526-9c45-427b-abcc-65d6e1f87158,4f412ba5-ecf7-4c9a-80a5-4250f6400957,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-67-6217,67,,,,No,Tumor Resection,TCGA-67-6217-01A,7a26df49-5d12-4dc2-b686-07e015a415b0,12e50a65-f017-45a8-b176-10ceb6e8d754,YES,L858R,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7760,69,,,,No,Tumor Resection,TCGA-69-7760-01A,d21e7461-c76d-4ae7-be02-313c3c34118d,f412cb0d-3502-40eb-aad0-f0ca27986ae0,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7761,69,,,,No,Tumor Resection,TCGA-69-7761-01A,36101746-9c10-478e-96fb-8b47d057a6d4,7e386d75-2dbc-4138-b3b0-106776179898,YES,Other,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7763,69,,,,No,Tumor Resection,TCGA-69-7763-01A,8a884668-03c2-44bb-8ea0-5b0d0bc68aa4,fc5acadd-ea8f-4e82-ab61-fb990945d07b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7764,69,,,,No,Tumor Resection,TCGA-69-7764-01A,09f9f414-db5b-4b54-9e8e-234bf9d7c678,725a21a4-0067-45fc-b8f2-d9f22049f574,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7765,69,,,,No,Tumor Resection,TCGA-69-7765-01A,0905662e-ae14-4807-94ef-69db108fa2ee,f9291f6e-283f-434b-ad5a-d498ef81532a,NO,Other,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7973,69,,,,No,Tumor Resection,TCGA-69-7973-01A,577f10d0-c9a2-47c3-aa2f-b1bd5bd86d90,c28969c9-7e3a-4f87-aee0-83eadf2b8edd,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7974,69,Stage IIIA,7th,No,No,Tumor Resection,TCGA-69-7974-01A,87d1edd3-df03-4046-a888-86baa85639b6,a3b204a6-1be9-457b-826d-e5ee282829d8,YES,Other,,,other_or_uncertain,matched_rna_and_dna
+TCGA-69-7978,69,,,,No,Tumor Resection,TCGA-69-7978-01A,466db517-921b-47e8-b249-b4c9bd714bfd,4ea9860a-b1c6-435b-a9f1-964ac7e77793,YES,Other,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7979,69,,,,No,Tumor Resection,TCGA-69-7979-01A,668d7295-629a-496a-b525-b5b8157baf11,c3721df1-653c-408e-b3fa-b7c11c1e3413,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-7980,69,,,,No,Tumor Resection,TCGA-69-7980-01A,6feef177-114c-4285-b242-481fe0aea551,aef0b9f8-8760-458e-80ad-54c7264d3eb3,YES,Other,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-8253,69,,,,No,Tumor Resection,TCGA-69-8253-01A,15998b11-5041-4e2d-94d9-cf714c796c13,c3cc60c0-f902-4da8-b5fe-282004a710b0,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-8254,69,,,,No,Tumor Resection,TCGA-69-8254-01A,e0ff7e04-078a-46a4-ac8c-8a287c1d608e,3c35a4b3-744d-45a4-a95a-6369e88e9d98,YES,Other,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-8255,69,,,,No,Tumor Resection,TCGA-69-8255-01A,157223aa-aab5-4522-8ff2-8104ea3561d9,e2025176-89e8-4afd-8e08-3b89c336e0c2,YES,Other,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-8453,69,,,,No,Tumor Resection,TCGA-69-8453-01A,fe20855f-d3ce-4e02-b2dd-3df15eab44bf,,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-69-A59K,69,,,,No,Tumor Resection,TCGA-69-A59K-01A,36432508-6673-489b-aefe-d172b83abac2,9a09f5eb-719e-4b40-a83f-cc609c5252c6,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-71-6725,71,,,,No,Tumor Resection,TCGA-71-6725-01A,1f911a28-0d7a-4f57-b358-cc6277b2008b,795d8614-476a-4404-8262-90002c19941c,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-71-8520,71,,,,No,Tumor Resection,TCGA-71-8520-01A,d23c89e5-b295-40b7-a5e8-ee1d4a584dd4,4d2b3e1f-f8d0-4188-b3bf-7f2ea01620e3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-4658,73,,,,No,Tumor Resection,TCGA-73-4658-01A,c568fdc8-6942-44ff-a9d9-3f7a03fdc62a,be733141-d5f0-4e24-b512-2eaa9786d6ee,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-4659,73,Stage IIIA,6th,No,No,Tumor Resection,TCGA-73-4659-01A,6d0c282d-43d7-44fb-94e6-25771385e326,817fc690-3aed-489d-a74d-d74f53610656,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-73-4662,73,,,,No,Tumor Resection,TCGA-73-4662-01A,38bc7dc7-3a4f-4fd9-ad6d-306dc8a3b7f6,a7e41e8a-57ac-4206-a300-ce3377059e5a,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-4666,73,,,,No,Lobectomy WITH mediastinal lymph node dissection,TCGA-73-4666-01A,7b3f1e0a-2d0a-40a6-9ccd-deb403fd2f16,b83cff33-e595-4835-8e5f-f03cc0713016,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-4668,73,,,,No,Lobectomy WITH mediastinal lymph node dissection,TCGA-73-4668-01A,239d18cb-2886-48a0-9a3d-76558819dabd,d59dfd97-0cb6-40ac-9aa7-6af76a1830dd,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-4670,73,,,,No,Lobectomy WITH mediastinal lymph node dissection,TCGA-73-4670-01A,f4288244-7a1c-4a61-98f6-6c1a06ccde2d,a86d8d33-7f58-483b-9e7a-d650c26322c4,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-4675,73,Stage IIIA,7th,No,No,Tumor Resection,TCGA-73-4675-01A,a60f0ff5-6f4c-43a1-8dda-10b882880bfc,64cd7216-82b7-4576-8b36-e68eb05e8a68,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-73-4676,73,,,,"Yes, Pharmaceutical Treatment Prior to Resection",Tumor Resection,TCGA-73-4676-01A,4320b770-69f3-4dd2-afea-8b7f7cdf44c2,c7910d9c-92e7-4992-b68f-6a35a93ff6b7,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-4677,73,,,,No,Lobectomy WITH mediastinal lymph node dissection,TCGA-73-4677-01A,efc4983d-f573-4996-bf5c-5aaa1aafd730,582ecb35-f147-4b97-9c80-d1ebb0affdd9,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-7498,73,,,,No,Tumor Resection,TCGA-73-7498-01A,7181e057-0ec7-410b-b0fe-ff8de3d14d98,d9c46dd7-be43-4e5a-b1d0-c7279d6b6d54,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-7499,73,,,,No,Tumor Resection,TCGA-73-7499-01A,cba15984-128b-4bd9-8202-14afbf1f74b2,4043db72-f008-44d3-b59d-660a2272e4b8,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-73-A9RS,73,,,,No,Tumor Resection,TCGA-73-A9RS-01A,f7d58012-79f4-440f-add6-8a00728e96ba,0aa4fbc1-ec6c-4376-b2c7-5e796584d234,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-5122,75,,,,No,Tumor Resection,TCGA-75-5122-01A,13f74ba9-96c5-4074-9589-3ce0e183c0e9,c8755d74-d76b-44da-8a70-e00545e9de66,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-5125,75,,,,No,Tumor Resection,TCGA-75-5125-01A,f93cc1fb-b3d9-4b1e-94bf-54e40b505b34,f835c7f5-8be9-4a5d-a07d-df568a883dac,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-5126,75,Stage IIIA,,No,No,Tumor Resection,TCGA-75-5126-01A,e1638627-67cc-44f9-9a79-6748968a06af,8412af57-4d6f-44eb-be68-7c175c6b4be7,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-75-5146,75,,,,No,Tumor Resection,TCGA-75-5146-01A,62cdda72-a90e-49e7-9423-24540d696049,95db3ed6-4817-46bf-bad4-5f7ae09c5374,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-5147,75,,,,No,Tumor Resection,TCGA-75-5147-01A,a912206f-60e9-4564-9d84-db9c3ee75343,31feb00f-ddca-48b4-a94a-0d465079a281,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-6203,75,Stage IIIA,6th,No,No,Tumor Resection,TCGA-75-6203-01A,64101504-305f-4c62-bc27-40493e3c9575,e98d04b5-71b8-49cb-979a-c2684a9cc74f,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-75-6205,75,,,,No,Tumor Resection,TCGA-75-6205-01A,cde8569f-d0a0-4f05-a86e-0f9d84361faf,59e1b937-0c64-4550-9cd6-5c2af40e85bc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-6206,75,,,,No,Tumor Resection,TCGA-75-6206-01A,9123a775-d686-49ab-90e7-0dc572c2fcaf,1ce62e4b-ba0b-4410-a508-569d44de1f4b,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-6207,75,Stage IIIA,6th,No,No,Tumor Resection,TCGA-75-6207-01A,576ad342-ce70-4c3c-b69d-8f1f5c4cd358,b9e60d1f-e1a5-4afd-bb85-8d7586646e45,[Not Available],[Not Available],p.E746_A750del,,exon_19_deletion,matched_rna_and_dna
+TCGA-75-6211,75,,,,No,Tumor Resection,TCGA-75-6211-01A,667a9066-debb-4f43-94f7-3277e66d8991,3a79de6c-d4e3-4ca5-b862-8800f01d9116,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-6212,75,,,,No,Tumor Resection,TCGA-75-6212-01A,bb5264e1-0dbf-4b28-9fbe-0a8602c13369,873e2d89-7b01-4e6a-8221-5440fdd0a295,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-6214,75,Stage IIIA,6th,No,No,Tumor Resection,TCGA-75-6214-01A,ef2621f5-ec61-42ee-879f-9d7615372a5e,68212b71-6b6f-4825-91f5-80ee54a7f679,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-75-7025,75,,,,No,Tumor Resection,TCGA-75-7025-01A,0766019a-c9b7-4224-973e-f1cfa16082ac,67929cd7-8ce6-4fae-b44e-9c123366666e,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-7027,75,,,,No,Tumor Resection,TCGA-75-7027-01A,b7b898c7-f63f-43d3-864a-406e842db2fe,b931fc3c-3928-4737-8316-5832ec099b4f,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-7030,75,,,,No,Tumor Resection,TCGA-75-7030-01A,89785c02-2345-4fa3-b73b-4d9da706c972,a05cc25a-f110-4410-8f60-ec64b8b848c3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-75-7031,75,,,,No,Tumor Resection,TCGA-75-7031-01A,bb69e798-8c83-4c12-b622-3155e1972e6f,6bfa1e21-392f-4400-be5e-74deba5cb673,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7143,78,,,,No,Tumor Resection,TCGA-78-7143-01A,231aa983-3ef3-476b-bdb3-bab9d66f71e6,,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7145,78,,,,No,Tumor Resection,TCGA-78-7145-01A,50966d1a-3934-4fb5-9fc4-71f399cf5105,652f3ee5-c653-4596-aeee-28984b11c5ae,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7146,78,Stage IIIA,6th,No,No,Tumor Resection,TCGA-78-7146-01A,df03bdab-42a9-4467-a767-b584bb60e926,a594321c-a1aa-45c7-8460-ee554b75c97e,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-78-7147,78,,,,No,Tumor Resection,TCGA-78-7147-01A,4dbd91d6-8d7b-4e6d-9dc1-3347c3f3996d,f1efa2b4-7be6-44db-8eb1-52acf869b6e0,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7148,78,,,,No,Tumor Resection,TCGA-78-7148-01A,443ccb95-79d0-47ea-9915-18d5bc10eac4,22fc52e1-b395-4d0d-81ea-335a5a65dff3,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7149,78,Stage IIIB,6th,No,No,Tumor Resection,TCGA-78-7149-01A,c2accf79-6461-4082-b201-c6f881dc6ea2,178d9508-7d4d-4e62-b88a-83029c289c15,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-78-7150,78,,,,No,Tumor Resection,TCGA-78-7150-01A,8a518a19-2c85-42ec-b027-47139aa442d4,e5900ade-7e1e-4cd0-a857-a2571472733d,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7152,78,,,,No,Tumor Resection,TCGA-78-7152-01A,bec02792-06e1-4789-871d-b5b4a5989786,c53f2c29-fa87-40cd-a7b8-da1ea85523c5,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7153,78,,,,No,Tumor Resection,TCGA-78-7153-01A,c2371da5-868b-4788-91ec-c9d4bd8d8085,0df48670-c857-469e-b1fa-c06ca744fc5a,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7154,78,Stage IIIA,6th,No,No,Tumor Resection,TCGA-78-7154-01A,6c66987a-38f6-4125-8ac1-aa55921fcc26,9f22ba12-9cf9-4b68-9561-8096d2d46355,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-78-7155,78,,,,No,Tumor Resection,TCGA-78-7155-01A,d7439e19-2ab4-4209-9628-16e6ae6bc11e,3b0339db-235b-411b-8954-5504b38896b9,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7156,78,,,,No,Tumor Resection,TCGA-78-7156-01A,129f7ee5-6342-4a24-9317-d52462ce6a70,93cd07f3-bf6b-4d35-8c5a-483bd2ce7221,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7158,78,Stage IIIB,6th,No,No,Tumor Resection,TCGA-78-7158-01A,1d7b2b60-11d7-4803-8c7f-45fc6ce45a25,5dc8cf06-98c7-4552-b64d-80304abc70de,NO,[Not Available],p.L907M,,other_or_uncertain,matched_rna_and_dna
+TCGA-78-7159,78,,,,No,Tumor Resection,TCGA-78-7159-01A,e0d8cd2d-967f-4b04-afa9-3aca54bcaf5d,2f6ef881-200b-4bc4-960c-fce2a6609da2,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7160,78,,,,No,Tumor Resection,TCGA-78-7160-01A,aaa72a07-5214-4145-9fb5-99c22b7c248a,dc39b9bf-3853-4d10-87e1-d7f7c8fe4cf3,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7161,78,,,,No,Tumor Resection,TCGA-78-7161-01A,a35c257e-f8b8-4d58-8ecb-92b1b0bc59f3,c1448109-b5b1-40cb-9427-099322af712f,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7162,78,,,,No,Tumor Resection,TCGA-78-7162-01A,5edfb99b-ef38-4f97-a59b-efea8738442c,fd356323-7ae6-4429-a8ea-a5572c44301c,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7163,78,,,,No,Tumor Resection,TCGA-78-7163-01A,669ce970-42a3-4797-bf9c-0de40a021bbf,09287c06-1227-471d-856c-157ef1266de9,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7166,78,,,,No,Tumor Resection,TCGA-78-7166-01A,41f852c7-01e8-46b3-8082-da2e00a4ef9d,f3783fb1-d04b-4132-bafc-ba27741c82e4,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7167,78,,,,No,Tumor Resection,TCGA-78-7167-01A,4bd86df0-6768-4741-8d01-51fe34dd57fd,35b78980-8e78-4d69-881e-66188ec1e6b3,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7220,78,Stage IIIA,6th,No,No,Tumor Resection,TCGA-78-7220-01A,1098101e-1770-4055-ae41-d6c15e1c7b90,ccb0546a-7557-44e6-8fbd-39df6c72e998,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-78-7535,78,,,,No,Tumor Resection,TCGA-78-7535-01A,ad636e79-be59-4821-8303-7d2e7389b22f,84a48edd-9391-4b35-b78c-506fd1191abc,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7536,78,Stage IIIA,6th,No,No,Tumor Resection,TCGA-78-7536-01A,7cf36ebf-b16e-49ac-bcc4-b127b1f2a3da,1da591c2-45a1-4912-99ef-d797969bedad,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-78-7537,78,,,,No,Tumor Resection,TCGA-78-7537-01A,25857230-7253-4929-a790-90815194b213,32b0df94-fc9d-4a51-b207-37c844f4e931,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7539,78,,,,No,Tumor Resection,TCGA-78-7539-01A,27884724-a2c0-4b3e-921a-54e5f8bf1faa,710cf1c6-2f90-4e98-a60d-721f72624425,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7540,78,,,,No,Tumor Resection,TCGA-78-7540-01A,477d7181-e081-4577-ac06-e508b1239989,6f448407-401e-48d2-b31e-60e70e7c0889,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7542,78,,,,No,Tumor Resection,TCGA-78-7542-01A,72d9c332-92e3-4f9c-899d-1de9969b1bd6,a350afa2-198c-4462-8625-ba2410d823fe,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-7633,78,,,,No,Tumor Resection,TCGA-78-7633-01A,0f01f50f-495a-455d-986d-28c65e345a80,b7e50c64-0f35-4c1f-82cd-140b64b0b4b8,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-8640,78,,,,No,Tumor Resection,TCGA-78-8640-01A,169b5555-f64c-4bbd-9c07-af0c42ddb6aa,e681dafb-5643-465e-b2ad-b0f546e073a4,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-8648,78,,,,No,Tumor Resection,TCGA-78-8648-01A,ab3c7d7c-7ad0-4f26-9991-ddd288598936,5bd51e0a-3c35-4343-88fd-e481ec420ded,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-8655,78,,,,No,Tumor Resection,TCGA-78-8655-01A,9940e2a8-6a68-4482-a1bc-2a6edb7d52cd,a8c70d6b-6eea-40aa-8125-ff5186e8706f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-8660,78,,,,No,Tumor Resection,TCGA-78-8660-01A,c97d6c2a-9866-4893-8cff-ee747c4a4550,8f1edc95-995a-49aa-88b4-23669a44cf55,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-78-8662,78,,,,No,Tumor Resection,TCGA-78-8662-01A,06a639d9-ade5-4cbb-91b0-a41449ce4f49,b232dcc8-e157-4d9d-bf18-83d75b31a70b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-80-5607,80,,,,No,Tumor Resection,TCGA-80-5607-01A,ac9d6b6d-37e9-44ca-9f70-0e6351c39341,1140a1ab-bec5-4884-bf42-ec7eb80756dd,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-80-5608,80,,,,No,Tumor Resection,TCGA-80-5608-01A,5695292b-7c39-4ee6-94e8-987f4a456635,0e62c7ad-6285-4329-a824-affb4f06d811,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-80-5611,80,,,,No,Tumor Resection,TCGA-80-5611-01A,1d8df3eb-b059-47f7-b3fa-f4eb3f568423,49670ab9-80b8-4ad1-bec3-5c591342abda,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-83-5908,83,,,,No,Tumor Resection,TCGA-83-5908-01A,de0b900f-151a-4173-a070-3ec31ec05aed,7ab6e0cc-73f2-481f-8c74-e89161f6c6ed,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-6562,86,,,,No,Tumor Resection,TCGA-86-6562-01A,a135a2b4-bc6a-4dd6-baa9-f08ab2d4971a,4d69eb0c-4110-48f6-a540-0a14a1fab3c1,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-6851,86,,,,No,Tumor Resection,TCGA-86-6851-01A,24fa0c9f-c679-486d-846a-66fbc8d30b0a,5ae532c3-6923-4272-8286-97ace9db9437,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-7701,86,,,,No,Tumor Resection,TCGA-86-7701-01A,66e79734-9053-4f61-9a32-bee376f5dab0,4ec598a0-1c13-46ec-921a-08bed238e017,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-7711,86,,,,No,Tumor Resection,TCGA-86-7711-01A,8b071bf3-0d85-4aba-aa46-d0800dcc8640,96dfac91-0f8f-4ae7-86ea-77092d3159c4,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-7713,86,,,,No,Tumor Resection,TCGA-86-7713-01A,db0caa6a-e863-4dad-a911-0c69127be9df,3cb287d4-4de0-48e9-aa7e-6dac44363360,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-7714,86,Stage IIIA,7th,No,No,Tumor Resection,TCGA-86-7714-01A,4f59681b-3811-4569-aa50-ed031f7e370a,1efa25a1-2998-4d61-a02c-f112e98322c4,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-86-7953,86,,,,No,Tumor Resection,TCGA-86-7953-01A,8be349eb-2407-4f51-809a-ceb5542e0cf1,b6171ad0-d84d-46c2-adaa-500b7b45bbbb,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-7954,86,,,,No,Tumor Resection,TCGA-86-7954-01A,cb59cd67-2756-45e1-80c7-67ad6d6823d4,2ff606b8-6f4d-4b67-9cbb-f3c9ac6755bc,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-7955,86,,,,No,Tumor Resection,TCGA-86-7955-01A,97541ffe-94e7-4130-9bac-65528de8d6f5,9e864a4d-37e6-437e-a7e2-4a46b13c4ac2,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8054,86,,,,No,Tumor Resection,TCGA-86-8054-01A,51c0568a-3e54-42a0-b805-0a90905cc865,8554e9fc-5778-4a05-b034-541a5fc5b581,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8055,86,,,,No,Tumor Resection,TCGA-86-8055-01A,9bdba133-a1e0-4482-add2-af6493ebdbe5,1f2ff351-e12c-4493-ae70-ba531a83c479,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8056,86,Stage IIIA,7th,No,No,Tumor Resection,TCGA-86-8056-01A,990303de-eff3-4418-b305-9bf63236826f,afe8896f-ed8a-4c9a-972a-2b2b85afd56c,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-86-8073,86,,,,No,Tumor Resection,TCGA-86-8073-01A,08d83462-5fcb-40c6-9d44-dbc42faa4df6,0a250294-e760-418a-bed3-be259ae161e1,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8074,86,,,,No,Tumor Resection,TCGA-86-8074-01A,64c35a37-5b92-4e2e-831d-9bbe50401dd5,61300c06-3272-45e4-b19f-94dfd276debd,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8075,86,,,,No,Tumor Resection,TCGA-86-8075-01A,51054c11-8e2f-4f52-bdaf-ebb515508a28,5ee9ff69-bbba-4d72-a9f4-e2e4b282799e,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8076,86,,,,No,Tumor Resection,TCGA-86-8076-01A,dd6ec250-8d4d-4129-9664-7451c1760f4b,56ee7c04-78c2-4484-bbff-7bca5056a4e3,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8278,86,,,,No,Tumor Resection,TCGA-86-8278-01A,4b98f37e-33fc-4bf0-b6cd-4c900bcc9d2a,dc2f5320-ada0-44f6-b9d3-dea5d372ad85,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8279,86,,,,No,Tumor Resection,TCGA-86-8279-01A,5dd8168d-fe35-4a32-8520-1deaef953b10,bacacd29-acff-4cb9-b4dd-fbbdfed97b07,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8280,86,,,,No,Tumor Resection,TCGA-86-8280-01A,afa5c7c4-02f8-4417-873c-378937f5fbbb,3307d2d2-5e85-4dfa-8458-959837cab5e1,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8281,86,,,,No,Excisional Biopsy,TCGA-86-8281-01A,bbbd3cd5-cfd3-418b-ab3a-243de430a5e1,6b197f17-cb41-47b5-a743-336d6143cf1b,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8358,86,,,,No,Tumor Resection,TCGA-86-8358-01A,5ecec8fc-845f-43cf-82c3-73dea85cc53c,,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8359,86,Stage IIIA,7th,No,No,Tumor Resection,TCGA-86-8359-01A,bae501f3-c0ba-4646-8027-0623869176f4,d79e33f3-cf31-4798-9278-4571536ec4c2,[Unknown],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-86-8585,86,,,,No,Tumor Resection,TCGA-86-8585-01A,71ac888b-0acc-4cfd-a21a-4c9ff8d06bf9,f56b0c73-f6b2-4c84-84f2-d2f3e817da7c,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8668,86,,,,No,Tumor Resection,TCGA-86-8668-01A,7f9624e7-0e7b-4a2b-8413-1737f0f7c1d0,e6eba534-2f5c-4001-a45f-aedea1b56a81,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8669,86,,,,No,Tumor Resection,TCGA-86-8669-01A,508c6166-6095-4133-a42a-79d75b0c0e31,42976f01-b92f-4136-b17f-17ab049bebab,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8671,86,,,,No,Tumor Resection,TCGA-86-8671-01A,58390e08-43b2-4517-b57c-ff899594e55a,e62aaf6b-abf9-4129-9e80-a576432b0437,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8672,86,,,,No,Tumor Resection,TCGA-86-8672-01A,3362c701-3af3-4947-983a-6039b67d1526,7649191a-1cc7-4936-907e-9e6f9e0529bf,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8673,86,,,,No,Tumor Resection,TCGA-86-8673-01A,ece9f585-2710-4e10-b292-c5fbf588eda9,6c4ea4ee-dcfc-4481-80ed-c146c2ff9818,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-8674,86,,,,No,Tumor Resection,TCGA-86-8674-01A,3604ee2d-3fdc-40fa-95ab-a3f420334ac5,8f6f8bf0-995b-4ce4-8700-aa120fb0043f,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-A456,86,,,,No,Tumor Resection,TCGA-86-A456-01A,52d91ece-345c-4c5d-800a-121955b93c66,306d2308-a5f0-41a4-81b9-48e037117f23,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-A4D0,86,,,,No,Tumor Resection,TCGA-86-A4D0-01A,15a57d06-841c-473e-b89e-389f1df3504a,0ab3b1d5-6990-4918-9cfb-77e3a749d199,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-A4JF,86,,,,No,Tumor Resection,TCGA-86-A4JF-01A,2c81c69f-e08a-4586-b3f9-33d4af417d1f,376e0df4-6287-4ef6-8af5-f7f4f0285e1c,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-A4P7,86,,,,No,Tumor Resection,TCGA-86-A4P7-01A,0c09a94d-8885-49fb-91c1-aa0ebf52386a,3e4ee4d8-83e1-4045-9e90-dc98ac3224b3,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-86-A4P8,86,Stage IIIA,7th,No,No,Tumor Resection,TCGA-86-A4P8-01A,1c5de7db-7e05-4289-ace6-b59b6e2392e7,e26d6530-33a4-4f91-9d84-40ad0f2b5ea3,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-91-6828,91,,,,No,Tumor Resection,TCGA-91-6828-01A,afdf58d1-5814-4e78-a92e-26fbcc97da32,b46d0c18-28dc-42fc-a599-04cfc4ac247a,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6829,91,,,,No,Tumor Resection,TCGA-91-6829-01A,ffec28dd-cc44-4057-bcc3-ccc0cd2331c2,0c396d1a-8cc9-4af7-8acc-91138b476f33,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6830,91,,,,No,Tumor Resection,TCGA-91-6830-01A,472406b3-cc1a-407e-bf38-a79046cfa952,09400a18-aff7-4b9d-ac61-c65239c28b11,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6831,91,,,,No,Tumor Resection,TCGA-91-6831-01A,14d76abd-84f2-4875-8d03-5a27b4505715,acd92446-98f7-4df5-9709-0432b54209e3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6835,91,,,,No,Tumor Resection,TCGA-91-6835-01A,8e14dba9-6132-483c-892b-b244704fdc38,1f1e44a3-bf1f-4017-a82f-b27a7d434b33,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6836,91,,,,No,Tumor Resection,TCGA-91-6836-01A,e7ae9253-4c2d-41bd-9d3a-c37e9841f479,6867f860-8669-4788-a3e3-f4e22380986f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6840,91,,,,No,Tumor Resection,TCGA-91-6840-01A,94861d8a-3b40-4334-9fb5-c9df71a1e1da,d41b4708-0ccc-474f-84c8-b85e2f5795dc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6847,91,,,,No,Tumor Resection,TCGA-91-6847-01A,32046abb-8476-4e4f-8090-1ce003107490,184ad1e4-efa0-4528-a18f-4b96e0be51e3,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-6848,91,Stage IIIA,6th,No,No,Tumor Resection,TCGA-91-6848-01A,3d08a99f-46c1-4e06-a042-521a54ebbe1e,94863b6b-7cbe-4aa4-90a0-cb5a1fa25436,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-91-6849,91,Stage IIIA,6th,No,No,Tumor Resection,TCGA-91-6849-01A,ad8bf3fe-2831-4c1c-81f9-c65e09b2d45e,bee4438b-3fbe-4a18-ba0e-749b7c399520,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-91-7771,91,,,,No,Tumor Resection,TCGA-91-7771-01A,a4ed7fd8-e220-46e6-90f7-3b208dbf4e05,32b00d18-e064-44d7-ada0-78ff1a8160b7,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-8496,91,,,,No,Tumor Resection,TCGA-91-8496-01A,12f5eaa4-9f64-4465-bfa6-3d9307e9f980,715bb9b5-0819-4e8e-9efe-f38e24d9f142,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-8497,91,,,,No,Tumor Resection,TCGA-91-8497-01A,65f85615-96a2-4b3c-ac05-ab67d0bf9e99,4715acb3-753d-4406-894b-ad2c09f0ef17,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-8499,91,,,,No,Tumor Resection,TCGA-91-8499-01A,249b6388-cdcd-477a-9461-cf0e41146230,d0aef9a8-1d05-40c0-8225-e8ea61e5f8d3,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-A4BC,91,,,,No,Tumor Resection,TCGA-91-A4BC-01A,32876f27-f304-4be0-8881-f9842a9fbb67,9ea07ea8-c64e-4236-897b-13006bcda9f2,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-91-A4BD,91,,,,No,Tumor Resection,TCGA-91-A4BD-01A,1529d8e6-10d2-4e7c-bfb1-66820434c835,de548eba-a556-440e-a7d1-8a116bfb5cbd,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-93-7347,93,,,,No,Tumor Resection,TCGA-93-7347-01A,45fe5e83-1e4a-4e0a-ac03-62ef32a90e77,0ba7dbf0-2634-4340-8d26-f182c3665a7d,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-93-7348,93,,,,No,Tumor Resection,TCGA-93-7348-01A,bfecde55-3ed3-4977-899b-d7c22b6df15b,b24cf492-595c-47b8-a62c-3d40ec30f2da,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-93-8067,93,,,,No,Tumor Resection,TCGA-93-8067-01A,d86a1079-2f10-4c42-9b6a-14498715c4ad,972f35c2-a12e-4f0f-8603-d62c736d76b5,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-93-A4JN,93,,,,No,Tumor Resection,TCGA-93-A4JN-01A,1aff8a31-97b2-4bde-ac5a-f3a958bf74dc,590f514e-a6a5-4a9c-a653-5709525281ea,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-93-A4JO,93,,,,No,Tumor Resection,TCGA-93-A4JO-01A,2ab0f01f-2f66-4489-9de7-2a0d61b6ea04,2e9b12d1-3446-400a-ba0e-4491167c75a9,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-93-A4JP,93,,,,No,Tumor Resection,TCGA-93-A4JP-01A,de82c428-0b33-48e0-a337-42ac0a434a24,29447f6e-930e-4538-a469-b20dd40ef845,YES,L861Q,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-93-A4JQ,93,,,,No,Tumor Resection,TCGA-93-A4JQ-01A,44d8e988-1a2b-4588-a64a-cf5a6c164e03,194031cc-b208-4b76-8185-9ac777cb242c,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-7039,95,,,,No,Tumor Resection,TCGA-95-7039-01A,8fadb6d4-de92-4301-9b6e-7dd857fec978,178421c1-a911-4404-81ce-83f399e6e4f8,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-7043,95,,,,No,Tumor Resection,TCGA-95-7043-01A,d3f1b81f-37ce-47b6-b98d-8530076007c7,88431233-111a-4901-b746-4a6d25f54c95,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-7562,95,,,,No,Tumor Resection,TCGA-95-7562-01A,d2000aa0-a3c5-4155-8995-80ec5f4436e2,897fa266-afac-4ab7-90d0-5046444486fc,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-7567,95,,,,No,Tumor Resection,TCGA-95-7567-01A,b5b25f89-cd67-44e5-89bd-be2bc1def4d8,eaba4756-5b04-49d8-be3d-b9b9fea147cb,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-7944,95,,,,No,Tumor Resection,TCGA-95-7944-01A,a14f02d4-6d07-409d-af7a-5d5f23640ad6,d26d1add-37bd-4a6b-83ab-97e23bc9b7a1,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-7947,95,,,,No,Tumor Resection,TCGA-95-7947-01A,8a898b7d-6f1b-4d2a-9f5d-0751ced1d7bf,0344b01e-7430-4200-81cb-d48a3a8998ac,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-7948,95,,,,No,Tumor Resection,TCGA-95-7948-01A,218eb2f2-24b1-4e41-9071-26ed97a2edc1,6621a8f6-e61c-4c68-b042-eac761721381,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-8039,95,,,,No,Tumor Resection,TCGA-95-8039-01A,030d778f-ecb4-44eb-8baa-4286e18c9fdd,2f5be210-1503-4a47-9b50-77ecc20ae7eb,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-8494,95,,,,No,Tumor Resection,TCGA-95-8494-01A,b7006975-82c2-4fcc-855d-5ef024ef3d4f,c5238aa5-5e5b-4437-afe4-d1c76b47bae7,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-A4VK,95,Stage IIIA,7th,No,No,Tumor Resection,TCGA-95-A4VK-01A,b6c69243-9731-4578-b037-ac997cbdc7dc,42e75696-f91f-4815-add7-2cff3af0e4c1,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-95-A4VN,95,,,,No,Tumor Resection,TCGA-95-A4VN-01A,d84121c5-5421-43a4-825a-40f357ecc97b,f1b5c106-1005-4566-9333-73a15d148823,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-95-A4VP,95,Stage IIIA,7th,No,No,Tumor Resection,TCGA-95-A4VP-01A,a5e1a78c-7e7a-41e8-8c45-872028f6b5a0,597cdc66-17b0-496a-b51d-778df192aca7,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-97-7546,97,,,,No,Tumor Resection,TCGA-97-7546-01A,6bec00ac-81d0-4f29-bb4d-99102992914c,ffc4b353-7444-4aa7-9475-91eb3b999227,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-7547,97,,,,No,Lobectomy,TCGA-97-7547-01A,7f70c9bb-a18a-45e8-8177-34145a6c0dc9,3cda202f-8669-48a7-a8ff-82f92284e7ea,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-7552,97,,,,No,Tumor Resection,TCGA-97-7552-01A,932ccb56-ad41-40a0-9ab3-21f490c60af5,e89e47e9-d2f5-4bb9-b067-e68476b3bd28,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-7553,97,,,,No,Tumor Resection,TCGA-97-7553-01A,8a2d17e2-4ec1-42b6-8825-6d80ffe4b916,fd852a09-d4fc-48a7-a58f-5b515420af36,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-7554,97,Stage IIIA,7th,No,No,Tumor Resection,TCGA-97-7554-01A,f19a1a66-ddc9-4567-80db-d009bb455b25,df6156a5-6f74-4dce-8f2e-8f98550c6b6c,[Not Available],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-97-7937,97,,,,No,Tumor Resection,TCGA-97-7937-01A,6508912f-5f91-43e6-8e63-9233bf3e81eb,c1e449cd-167f-41bf-9a90-f1426c88e1da,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-7938,97,,,,No,Tumor Resection,TCGA-97-7938-01A,86757083-5e47-423f-91e3-5f2ad6779b27,c68dd550-fd19-4323-9d07-6387be57ee96,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-7941,97,,,,No,Tumor Resection,TCGA-97-7941-01A,d4eb86d5-1952-449c-a5d7-20ccc04f0d07,db36d7f8-cde3-4218-bcc7-ab991f76306c,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-8171,97,,,,No,BI-LOBECTOMY,TCGA-97-8171-01A,de38d138-723c-4256-98f4-2788f7cf1e87,3c9219ac-cf5f-4ab9-9bf3-5ff16a4ab1ff,YES,Exon 19 Deletion,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-8172,97,,,,No,LOBECTOMY,TCGA-97-8172-01A,942673a7-5072-466f-985c-42d38aeb5c2c,9f710d18-73e3-4576-8397-345d60eaa9e5,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-8174,97,,,,No,LOBECTOMY,TCGA-97-8174-01A,16dc015e-0f5b-4278-a0cb-9ae30a280161,b1234497-2a27-46d5-b030-d12748185c4a,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-8175,97,,,,No,WEDGE RESECTION AND COMPLETION LOBECTOMY,TCGA-97-8175-01A,6525f4e0-ba79-4576-89b3-df0ab6e45309,aac15f05-c0d9-4ec5-9c0f-9f52ea9175cf,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-8176,97,Stage IIIA,7th,No,No,LOBECTOMY,TCGA-97-8176-01A,f201ba16-5cb7-42d0-9865-e413fffa3532,08dc3e42-c96a-4550-9f7e-f3ae3b4f728b,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-97-8177,97,,,,No,LOBECTOMY,TCGA-97-8177-01A,0e6fc8f1-34ca-4f3b-9d71-5a867e5efb07,f50e5b1c-99bc-4e7e-8f39-5f421c4ea2fd,YES,L858R,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-8179,97,,,,No,Tumor Resection,TCGA-97-8179-01A,2e2eb2df-d002-49ac-86e7-5ed33e9eabf3,d43ef3c0-ed72-4133-be6e-0a00c8cda220,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-8547,97,Stage IIIA,7th,No,No,LOBECTOMY,TCGA-97-8547-01A,bb47dbbf-75f5-4bbf-bd1a-ca81383f211b,fbf056f2-8cd3-4ad1-83a1-608f41362823,YES,Exon 19 Deletion,p.E746_A750del,,exon_19_deletion,matched_rna_and_dna
+TCGA-97-8552,97,,,,No,Segmentectomy,TCGA-97-8552-01A,63f5b69e-2307-4be6-98e4-b0f57b6394d0,22bafb55-4327-4fbc-8443-0587fb49d8fd,YES,Exon 19 Deletion,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4LX,97,,,,No,Tumor Resection,TCGA-97-A4LX-01A,0f37f5ba-3582-4c61-8c70-bf9b0ede6e71,7147b412-20da-4617-93db-29578230b4af,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4M0,97,,,,No,LOBECTOMY,TCGA-97-A4M0-01A,4e27513c-172b-4d19-a397-ade6df353e6c,b0e5f8aa-e144-4030-9b53-79783e53003f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4M1,97,,,,No,WEDGE RESECTION AND COMPLETE LOBECTOMY,TCGA-97-A4M1-01A,b53ceb0c-a338-46e2-a0e6-224dec5ea807,d4156a36-d1e3-4de0-9427-0effe07cbe21,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4M2,97,,,,No,Tumor Resection,TCGA-97-A4M2-01A,270a13b3-158c-4251-8c6a-5bc5275e0ebb,,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4M3,97,,,,No,Segmentectomy,TCGA-97-A4M3-01A,92b4ef29-b45a-4ec4-9251-8d6fb32cde90,a0f11989-c592-4d6b-a1ce-58f2a93cd7f0,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4M5,97,,,,No,Tumor Resection,TCGA-97-A4M5-01A,f90939c7-6e24-4aa5-8c34-c1fc1b79e485,cc56a73a-86b6-4289-9f1f-c4f86f3e9870,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4M6,97,,,,No,Tumor Resection,TCGA-97-A4M6-01A,975121d2-ba5d-4b2c-bd50-278311c7144a,85b4f6c7-6bc7-4faa-b579-174c8a5574c3,YES,Exon 19 Deletion,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-97-A4M7,97,,,,No,Tumor Resection,TCGA-97-A4M7-01A,656fd74d-49d8-40a5-8eb9-dac0fbe4ea2d,7c91d8b3-b6cc-437e-9211-f2a9d1314411,YES,L858R,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-99-7458,99,Stage IIIA,7th,No,No,Tumor Resection,TCGA-99-7458-01A,9f0a9ce9-6258-4a82-84c1-dc017a7eb760,73a2cb7b-27e6-4f65-94da-9c835ebf0921,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-99-8025,99,Stage IIIA,7th,No,No,Tumor Resection,TCGA-99-8025-01A,515aa64c-316b-497e-b877-7ab0c89a58bd,c1da8b3c-9372-482c-b448-6c4948f7bdfd,YES,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-99-8028,99,,,,No,Tumor Resection,TCGA-99-8028-01A,490ee22a-f171-4f7f-9d49-835afe7388c1,76fb3ed7-96c6-497f-8a8b-3253c0d2f3da,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-99-8032,99,,,,No,Tumor Resection,TCGA-99-8032-01A,e98c7df6-1a65-41a0-9182-c752c89eafc7,e101ac05-6e7f-4158-9050-f60305af13f1,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-99-8033,99,,,,No,Tumor Resection,TCGA-99-8033-01A,22cae278-eb88-4685-9ff7-667e53b50a34,d2403fa7-e05e-4622-aa92-8d4da98e3dc0,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-99-AA5R,99,,,,No,Tumor Resection,TCGA-99-AA5R-01A,30e51b69-6778-4125-bb18-86694d42a6e9,84cb2e34-c26d-459c-bf13-c94ca34cdc8e,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-J2-8192,J2,,,,No,Tumor Resection,TCGA-J2-8192-01A,19bb0296-340e-4594-9a87-4134b15c7187,5877a051-fc2f-4e02-b49b-b32ad032f948,YES,Exon 19 Deletion,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-J2-8194,J2,,,,No,Tumor Resection,TCGA-J2-8194-01A,d88c062b-3c19-46e9-92b8-b80f6c3eef56,3f7e6a62-368b-4354-8a5c-6cf515aef2f0,[Unknown],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-J2-A4AD,J2,,,,No,Tumor Resection,TCGA-J2-A4AD-01A,911a72ec-dcb3-4454-8f22-7bd4f9d29b21,308349b2-11c8-4cf8-bd42-c7f7ec2667a3,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-J2-A4AE,J2,,,,No,Tumor Resection,TCGA-J2-A4AE-01A,f2dbb2df-c98b-42d1-9fad-9708bc42fa03,07d5681a-c07b-4a25-bfc3-c8b56e36445c,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-J2-A4AG,J2,,,,No,Tumor Resection,TCGA-J2-A4AG-01A,bd820f5e-c8fd-4af5-b81c-2c51715cd759,895ed862-fb75-45eb-8251-a503fc5e3af2,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L4-A4E5,L4,,,,No,Tumor Resection,TCGA-L4-A4E5-01A,de26de4a-c738-4a8b-a44a-0eab208c0db2,84c239c8-71c5-4b89-8522-c9368950e2b1,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L4-A4E6,L4,,,,No,Tumor Resection,TCGA-L4-A4E6-01A,7bc6d1c2-7d78-4b67-9c0d-8a836047f721,d00797fa-95bc-41a5-9687-de759bb98109,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L9-A443,L9,,,,No,Tumor Resection,TCGA-L9-A443-01A,9796354a-6ac6-466b-a82b-f1e9785bc447,1b4b6b87-378a-4901-b977-9b572b6a823f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L9-A444,L9,,,,No,Tumor Resection,TCGA-L9-A444-01A,9bd26335-dd71-4821-b7d1-a4e24430fbb3,b8796b76-d1b1-4bbf-b6b1-f06cb3b3ee53,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L9-A50W,L9,,,,No,Tumor Resection,TCGA-L9-A50W-01A,0765d9e8-0fec-46bc-832a-89945435d5b1,e59b5718-84f4-48d1-9e79-c7e70b5b4a25,YES,T790M,,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L9-A5IP,L9,,,,No,Tumor Resection,TCGA-L9-A5IP-01A,04778fc1-a821-4029-a383-d88e711f3bee,d9ed62be-f357-4a24-b887-b1f4ba5228b4,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L9-A743,L9,,,,No,Tumor Resection,TCGA-L9-A743-01A,51847dea-489f-4df9-84f8-26a6f2579620,4b20d50c-f569-4703-93ec-584c267e3fdf,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L9-A7SV,L9,,,,No,Tumor Resection,TCGA-L9-A7SV-01A,a9e3a464-50ea-49a0-9482-1513ed167bf4,44a776b7-0eb2-463c-ab1d-80c654278f56,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-L9-A8F4,L9,,,,No,Tumor Resection,TCGA-L9-A8F4-01A,8be16a1a-383f-4365-b1e5-139b1625e3ce,fcb7d2b1-add0-4e0c-8b76-db00bab3bd18,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MN-A4N1,MN,,,,No,CT Guided Biopsy,TCGA-MN-A4N1-01A,5ef157e9-bb3d-4214-a946-f5bc2bbf74b6,74d1cc4f-9efa-4e3c-b6f4-8ba5808dc022,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MN-A4N4,MN,,,,No,Tumor Resection,TCGA-MN-A4N4-01A,7abd9747-a947-4b15-b51c-c82cda9f065c,4af323b6-4726-4635-a118-7232c7785f35,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MN-A4N5,MN,,,,No,Needle Core Biopsy,TCGA-MN-A4N5-01A,b6a0d742-e7bc-4d67-8014-675e62f1ddd0,1b9394ab-7d8c-4bbf-b431-2e01808cf08f,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4SV,MP,,,,No,Tumor Resection,TCGA-MP-A4SV-01A,968c4aa2-2bcd-4823-b7fa-fbedc41ddb25,9f05891b-cb21-4eed-8029-6e1e3e0407df,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4SW,MP,,,,No,Tumor Resection,TCGA-MP-A4SW-01A,555bdfe8-80bb-46db-80f1-421038f5c2b4,04cf76d7-4dc2-440d-a151-ce3a2d20fa5b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4SY,MP,,,,No,Tumor Resection,TCGA-MP-A4SY-01A,6b6751a5-2dad-4bb4-bfae-b2239770fad8,c386bb76-de34-4b20-b0c9-f03a8b5047bb,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4T2,MP,,,,No,Tumor Resection,TCGA-MP-A4T2-01A,,bcb43723-260d-465f-9fe8-a9519a57b29e,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4T4,MP,,,,No,Tumor Resection,TCGA-MP-A4T4-01A,0344d3bb-8bb2-459e-bc1f-ba31c7470d08,802dd560-e426-4819-97be-2879ea30bf81,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4T6,MP,Stage IIIA,6th,No,No,Tumor Resection,TCGA-MP-A4T6-01A,48d5fe32-37ca-4717-af64-1343a3561849,d1b83294-f226-4a26-b60c-601ea22ba6b0,NO,[Not Available],p.L747_E749del,,exon_19_deletion,matched_rna_and_dna
+TCGA-MP-A4T7,MP,,,,No,Tumor Resection,TCGA-MP-A4T7-01A,d54e9279-578f-40cd-8e55-fbd7af5279dd,010ba621-7ec1-452e-9115-b7ec5f9b37d2,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4T8,MP,Stage IIIA,6th,No,No,Tumor Resection,TCGA-MP-A4T8-01A,c343f781-c1df-4349-aab3-f159329a11da,4dad599e-bbfb-42a5-b23f-13511e29cf1e,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-MP-A4T9,MP,Stage IIIA,6th,No,No,Tumor Resection,TCGA-MP-A4T9-01A,8ddad1cb-d2ab-4fbf-865e-f134fcce0194,6f90c03c-96f5-47dc-85fa-279c634b257e,NO,[Not Available],p.L858R,,L858R,matched_rna_and_dna
+TCGA-MP-A4TA,MP,,,,No,Tumor Resection,TCGA-MP-A4TA-01A,692a5c89-8f1a-4e23-a490-b092c6bb37c5,b80e27d4-4762-4290-b8d4-cf232350bd2e,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4TC,MP,Stage IIIA,6th,No,No,Tumor Resection,TCGA-MP-A4TC-01A,2fa40914-d149-4f67-aa78-64723258314f,806c719d-7919-46a1-80bf-5239b2d951f3,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-MP-A4TD,MP,Stage IIIA,6th,No,No,Tumor Resection,TCGA-MP-A4TD-01A,df452e00-a7e9-4045-83fb-623885a542d4,902cb049-bebf-4684-8002-eaf909b26323,NO,[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-MP-A4TE,MP,,,,No,Tumor Resection,TCGA-MP-A4TE-01A,d8334fd5-d042-48b4-95f5-4d5e3c5166e9,e39fc5e4-1189-43d4-ae37-755097be758b,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4TF,MP,,,,No,Tumor Resection,TCGA-MP-A4TF-01A,ed3bcbbc-0f04-415f-a083-e34cefa9e310,81a8beea-4350-46e8-a4b6-335af0ba55c3,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4TH,MP,,,,No,Tumor Resection,TCGA-MP-A4TH-01A,9ee64463-e09f-4983-b83d-a6a5481cab9a,cd5571bd-0192-4e4b-af24-f1dcd1d80f74,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4TI,MP,,,,No,Tumor Resection,TCGA-MP-A4TI-01A,775f63d2-d752-4d68-abc1-129fce5c3301,,YES,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4TJ,MP,,,,No,Tumor Resection,TCGA-MP-A4TJ-01A,fc757476-1d31-470b-b648-79608b201bdc,12be6421-142b-47f2-889c-68f983d091ba,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A4TK,MP,,,,No,Tumor Resection,TCGA-MP-A4TK-01A,7a59e84b-2d4a-4148-966d-7eadeb61ef38,c212ca6c-4b04-40fb-ab4c-203f544cd337,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-MP-A5C7,MP,,,,No,Tumor Resection,TCGA-MP-A5C7-01A,648b0d02-f264-4d88-9997-baed8f000a60,099f0c40-3daf-4dcc-81e1-c56898003f56,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A4YF,NJ,,,,No,Tumor Resection,TCGA-NJ-A4YF-01A,46a5c6c0-f460-4036-b3e6-eea9ec82ea14,01e89769-e754-4eca-a5a3-b1b72ac4953f,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A4YG,NJ,,,,No,Tumor Resection,TCGA-NJ-A4YG-01A,3973bbdc-bc07-4deb-955b-3c40e88a68be,fef0254b-58ac-4c65-b83b-d862beb6ce47,[Not Available],[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A4YI,NJ,Stage IIIA,6th,No,No,Tumor Resection,TCGA-NJ-A4YI-01A,0b73f593-b6e8-4897-9b9b-f09e65e436b7,eb3743c1-f5ac-4003-8fe3-7b6170dfbc78,[Unknown],[Not Available],,,no_reported_variant_adequacy_unknown,matched_rna_and_dna
+TCGA-NJ-A4YP,NJ,,,,No,Tumor Resection,TCGA-NJ-A4YP-01A,e3339500-9481-4a24-a3b8-65b86dabc920,48083399-d37d-4d57-9036-6fb1f7741f15,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A4YQ,NJ,,,,No,Tumor Resection,TCGA-NJ-A4YQ-01A,140633c2-a8e9-4a2d-a044-082cd099ff98,d9b6674d-cad6-40bc-8902-036b8c1dfdc1,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A55A,NJ,,,,No,Tumor Resection,TCGA-NJ-A55A-01A,5eefc0d2-90b4-495f-803b-cfe9f158b980,4c8f7d14-91f9-4109-abc5-221211eef2f1,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A55O,NJ,,,,No,Tumor Resection,TCGA-NJ-A55O-01A,b0a1b626-c44b-4a95-b4a4-383fc63f8649,18b98442-0ada-44e7-a357-fd772524de60,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A55R,NJ,,,,No,Tumor Resection,TCGA-NJ-A55R-01A,db5e9553-ca85-4dcd-9229-2ac1ba208d52,ff23cba2-1621-4097-a452-dd90fed10435,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-NJ-A7XG,NJ,Stage IIIA,7th,No,No,pneumonectomy,TCGA-NJ-A7XG-01A,3c421a7f-8bde-4b4b-90e5-cf0ea11274ab,99503d51-c6d3-4116-9952-485963a90730,YES,Other,,,other_or_uncertain,matched_rna_and_dna
+TCGA-O1-A52J,O1,,,,No,Tumor Resection,TCGA-O1-A52J-01A,7a176670-7636-4329-951b-c118b816cfca,f9588875-a849-4a35-a90d-d96d402c3a88,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis
+TCGA-S2-AA1A,S2,,,,No,Lobectomy,TCGA-S2-AA1A-01A,deb2d529-5ea7-4a41-be07-f9239d7ac759,2c2f463b-28fd-44e5-94e4-a3562fdb221e,NO,[Not Available],,,not_evaluated,no_unique_primary_stage_III_diagnosis

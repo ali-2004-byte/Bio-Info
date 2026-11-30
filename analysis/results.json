@@ -1,0 +1,321 @@
+{
+  "source_counts": {
+    "stage_not_I_II_III": 45,
+    "wild_type": 355,
+    "exon_19_deletion": 12,
+    "other_or_compound_egfr": 9,
+    "L858R": 21
+  },
+  "model_cohort": 388,
+  "stage_counts": {
+    "I": {
+      "wild_type": 237,
+      "exon_19_deletion": 7,
+      "L858R": 15
+    },
+    "II": {
+      "wild_type": 60,
+      "exon_19_deletion": 4,
+      "L858R": 4
+    },
+    "III": {
+      "wild_type": 58,
+      "exon_19_deletion": 1,
+      "L858R": 2
+    }
+  },
+  "mapped_genes": 21311,
+  "egfr_probes": 8,
+  "patient_prevalence": 0.08505154639175258,
+  "threshold": 0.5,
+  "metrics": {
+    "prevalence": {
+      "auroc": 0.5,
+      "average_precision": 0.08505154639175258,
+      "brier": 0.07781788157915825,
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 33,
+      "true_negative": 355,
+      "sensitivity": 0.0,
+      "specificity": 1.0
+    },
+    "egfr_only": {
+      "auroc": 0.7775501493811353,
+      "average_precision": 0.23787686883700676,
+      "brier": 0.07559848782369397,
+      "true_positive": 0,
+      "false_positive": 2,
+      "false_negative": 33,
+      "true_negative": 353,
+      "sensitivity": 0.0,
+      "specificity": 0.9943661971830986
+    },
+    "pca_logistic": {
+      "auroc": 0.7994878361075544,
+      "average_precision": 0.26197898523103386,
+      "brier": 0.06962076346424745,
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 33,
+      "true_negative": 355,
+      "sensitivity": 0.0,
+      "specificity": 1.0
+    },
+    "elastic_net": {
+      "auroc": 0.8795561246265472,
+      "average_precision": 0.39610078830612105,
+      "brier": 0.06243059672327966,
+      "true_positive": 2,
+      "false_positive": 4,
+      "false_negative": 31,
+      "true_negative": 351,
+      "sensitivity": 0.06060606060606061,
+      "specificity": 0.9887323943661972
+    },
+    "random_forest": {
+      "auroc": 0.8390098164746052,
+      "average_precision": 0.3640248373983278,
+      "brier": 0.06690688060339516,
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 33,
+      "true_negative": 355,
+      "sensitivity": 0.0,
+      "specificity": 1.0
+    }
+  },
+  "exploratory_top_decile": {
+    "patients": 39,
+    "true_positives": {
+      "egfr_only": 13,
+      "pca_logistic": 11,
+      "elastic_net": 18,
+      "random_forest": 17
+    }
+  },
+  "calibration_bins": {
+    "egfr_only": [
+      {
+        "patients": 78,
+        "mean_score": 0.04379522619282629,
+        "observed_positive_rate": 0.01282051282051282
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.059392883153029125,
+        "observed_positive_rate": 0.02564102564102564
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.07301892536702621,
+        "observed_positive_rate": 0.0641025641025641
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.09257004259510476,
+        "observed_positive_rate": 0.07792207792207792
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.15941901701366362,
+        "observed_positive_rate": 0.24675324675324675
+      }
+    ],
+    "pca_logistic": [
+      {
+        "patients": 78,
+        "mean_score": 0.006609939101573494,
+        "observed_positive_rate": 0.01282051282051282
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.022147405815830558,
+        "observed_positive_rate": 0.02564102564102564
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.053705938908900186,
+        "observed_positive_rate": 0.02564102564102564
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.1065438880540479,
+        "observed_positive_rate": 0.14285714285714285
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.2197627268507437,
+        "observed_positive_rate": 0.22077922077922077
+      }
+    ],
+    "elastic_net": [
+      {
+        "patients": 78,
+        "mean_score": 0.010150386887962435,
+        "observed_positive_rate": 0.0
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.02191092927677808,
+        "observed_positive_rate": 0.01282051282051282
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.03674795711160299,
+        "observed_positive_rate": 0.02564102564102564
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.07266410711071389,
+        "observed_positive_rate": 0.06493506493506493
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.25214565125845834,
+        "observed_positive_rate": 0.3246753246753247
+      }
+    ],
+    "random_forest": [
+      {
+        "patients": 78,
+        "mean_score": 0.027176113655587943,
+        "observed_positive_rate": 0.01282051282051282
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.04740815541736622,
+        "observed_positive_rate": 0.02564102564102564
+      },
+      {
+        "patients": 78,
+        "mean_score": 0.06760294954717128,
+        "observed_positive_rate": 0.01282051282051282
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.09981134001756813,
+        "observed_positive_rate": 0.07792207792207792
+      },
+      {
+        "patients": 77,
+        "mean_score": 0.19754548697741595,
+        "observed_positive_rate": 0.2987012987012987
+      }
+    ]
+  },
+  "stage_iii_errors": {
+    "prevalence": {
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 3,
+      "true_negative": 58
+    },
+    "egfr_only": {
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 3,
+      "true_negative": 58
+    },
+    "pca_logistic": {
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 3,
+      "true_negative": 58
+    },
+    "elastic_net": {
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 3,
+      "true_negative": 58
+    },
+    "random_forest": {
+      "true_positive": 0,
+      "false_positive": 0,
+      "false_negative": 3,
+      "true_negative": 58
+    }
+  },
+  "paired_pca_minus_egfr_95pct_ci": {
+    "auroc": [
+      -0.06863849765258205,
+      0.09996158770806653
+    ],
+    "average_precision": [
+      -0.08847980624119887,
+      0.14838564222061681
+    ],
+    "brier": [
+      -0.011348935560393113,
+      -0.0007476804202147852
+    ]
+  },
+  "paired_pca_minus_comparator_95pct_ci": {
+    "prevalence": {
+      "auroc": [
+        0.2144622279129321,
+        0.3716303883909518
+      ],
+      "average_precision": [
+        0.10386793290018399,
+        0.32212618125691794
+      ],
+      "brier": [
+        -0.013175760543137599,
+        -0.0030895382169195407
+      ]
+    },
+    "egfr_only": {
+      "auroc": [
+        -0.06863849765258205,
+        0.09996158770806653
+      ],
+      "average_precision": [
+        -0.08847980624119887,
+        0.14838564222061681
+      ],
+      "brier": [
+        -0.011348935560393113,
+        -0.0007476804202147852
+      ]
+    },
+    "elastic_net": {
+      "auroc": [
+        -0.13248186086214253,
+        -0.03149167733674761
+      ],
+      "average_precision": [
+        -0.2728777816249469,
+        0.00040898183238850734
+      ],
+      "brier": [
+        -2.6185382332988566e-05,
+        0.013970118997175667
+      ]
+    },
+    "random_forest": {
+      "auroc": [
+        -0.07102005975245407,
+        -0.007424242424242435
+      ],
+      "average_precision": [
+        -0.2317199281637024,
+        0.015304309568719634
+      ],
+      "brier": [
+        -0.0004902027348569492,
+        0.005787597658506197
+      ]
+    }
+  },
+  "sources": {
+    "GSE72094_series_matrix.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE72nnn/GSE72094/matrix/GSE72094_series_matrix.txt.gz",
+      "sha256": "eef6a9704418b745f006f88131a3c041da3dc57d14709fa76812d8cd42b91591"
+    },
+    "GPL15048_probes.tsv": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL15nnn/GPL15048/soft/GPL15048_family.soft.gz",
+      "sha256": "c7c2d140469a8a7963484c9c30d870cccf31189b5410ed8c888d5b5ffe70519a"
+    }
+  }
+}

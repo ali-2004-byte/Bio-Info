@@ -1,0 +1,534 @@
+{
+  "shared_genes": 18575,
+  "models": {
+    "egfr_only": {
+      "us_selected_parameters": {
+        "logisticregression__C": 0.1
+      },
+      "auc_ci_95": {
+        "us": [
+          0.6895986895986896,
+          0.8459550459550459
+        ],
+        "japan": [
+          0.7230593334924044,
+          0.8461077308518253
+        ],
+        "japan_minus_us": [
+          -0.08722167944608873,
+          0.11124659914029977
+        ]
+      },
+      "us_mean_score": 0.11150879974514483,
+      "japan_mean_score": 0.4728762654542966,
+      "cutoff_for_us_oof_80pct_sensitivity": 0.1043088114638697,
+      "us_at_selected_cutoff": {
+        "tp": 30,
+        "fp": 110,
+        "fn": 7,
+        "tn": 187,
+        "sensitivity": 0.8108108108108109,
+        "specificity": 0.6296296296296297,
+        "ppv": 0.21428571428571427
+      },
+      "japan_at_selected_cutoff": {
+        "tp": 127,
+        "fp": 99,
+        "fn": 0,
+        "tn": 0,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "ppv": 0.5619469026548672
+      },
+      "us_selected_c": 0.1
+    },
+    "pca_logistic": {
+      "us_selected_parameters": {
+        "logisticregression__C": 1.0
+      },
+      "auc_ci_95": {
+        "us": [
+          0.7137546637546638,
+          0.8746064246064246
+        ],
+        "japan": [
+          0.732917760279965,
+          0.8550186908454624
+        ],
+        "japan_minus_us": [
+          -0.09960760689107154,
+          0.09543553933317742
+        ]
+      },
+      "us_mean_score": 0.10543643484135831,
+      "japan_mean_score": 0.14851800744126867,
+      "cutoff_for_us_oof_80pct_sensitivity": 0.07364088338605536,
+      "us_at_selected_cutoff": {
+        "tp": 30,
+        "fp": 114,
+        "fn": 7,
+        "tn": 183,
+        "sensitivity": 0.8108108108108109,
+        "specificity": 0.6161616161616161,
+        "ppv": 0.20833333333333334
+      },
+      "japan_at_selected_cutoff": {
+        "tp": 110,
+        "fp": 45,
+        "fn": 17,
+        "tn": 54,
+        "sensitivity": 0.8661417322834646,
+        "specificity": 0.5454545454545454,
+        "ppv": 0.7096774193548387
+      },
+      "us_selected_c": 1.0
+    },
+    "elastic_net": {
+      "us_selected_parameters": {
+        "logisticregression__C": 0.5,
+        "logisticregression__l1_ratio": 0.25
+      },
+      "auc_ci_95": {
+        "us": [
+          0.8047934297934297,
+          0.9424902174902176
+        ],
+        "japan": [
+          0.7632963493199714,
+          0.8711723534558179
+        ],
+        "japan_minus_us": [
+          -0.14776747040526583,
+          0.028846294397475398
+        ]
+      },
+      "us_mean_score": 0.10943719421471573,
+      "japan_mean_score": 0.18080350617170687,
+      "cutoff_for_us_oof_80pct_sensitivity": 0.11073156103063253,
+      "us_at_selected_cutoff": {
+        "tp": 30,
+        "fp": 58,
+        "fn": 7,
+        "tn": 239,
+        "sensitivity": 0.8108108108108109,
+        "specificity": 0.8047138047138047,
+        "ppv": 0.3409090909090909
+      },
+      "japan_at_selected_cutoff": {
+        "tp": 65,
+        "fp": 11,
+        "fn": 62,
+        "tn": 88,
+        "sensitivity": 0.5118110236220472,
+        "specificity": 0.8888888888888888,
+        "ppv": 0.8552631578947368
+      },
+      "us_selected_c": 0.5
+    },
+    "random_forest": {
+      "us_selected_parameters": {
+        "randomforestclassifier__max_depth": 5,
+        "randomforestclassifier__min_samples_leaf": 5
+      },
+      "auc_ci_95": {
+        "us": [
+          0.7757712257712258,
+          0.917940667940668
+        ],
+        "japan": [
+          0.7600314165274795,
+          0.8733834407062754
+        ],
+        "japan_minus_us": [
+          -0.1246504020126066,
+          0.055367912651377076
+        ]
+      },
+      "us_mean_score": 0.11545225205650218,
+      "japan_mean_score": 0.1800644053098473,
+      "cutoff_for_us_oof_80pct_sensitivity": 0.13603037868901935,
+      "us_at_selected_cutoff": {
+        "tp": 30,
+        "fp": 61,
+        "fn": 7,
+        "tn": 236,
+        "sensitivity": 0.8108108108108109,
+        "specificity": 0.7946127946127947,
+        "ppv": 0.32967032967032966
+      },
+      "japan_at_selected_cutoff": {
+        "tp": 108,
+        "fp": 34,
+        "fn": 19,
+        "tn": 65,
+        "sensitivity": 0.8503937007874016,
+        "specificity": 0.6565656565656566,
+        "ppv": 0.7605633802816901
+      }
+    }
+  },
+  "cohorts": {
+    "us": {
+      "patients": 334,
+      "positive": 37,
+      "prevalence": 0.11077844311377245,
+      "metrics_at_0_5": {
+        "prevalence": {
+          "auroc": 0.5,
+          "average_precision": 0.11077844311377245,
+          "brier": 0.09852149576200442,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 37,
+          "true_negative": 297,
+          "sensitivity": 0.0,
+          "specificity": 1.0
+        },
+        "egfr_only": {
+          "auroc": 0.7701337701337702,
+          "average_precision": 0.2621537224855673,
+          "brier": 0.09608360886099764,
+          "true_positive": 0,
+          "false_positive": 3,
+          "false_negative": 37,
+          "true_negative": 294,
+          "sensitivity": 0.0,
+          "specificity": 0.98989898989899
+        },
+        "pca_logistic": {
+          "auroc": 0.8004368004368003,
+          "average_precision": 0.353537465396262,
+          "brier": 0.08371972281437626,
+          "true_positive": 1,
+          "false_positive": 2,
+          "false_negative": 36,
+          "true_negative": 295,
+          "sensitivity": 0.02702702702702703,
+          "specificity": 0.9932659932659933
+        },
+        "elastic_net": {
+          "auroc": 0.8777868777868778,
+          "average_precision": 0.596279615900989,
+          "brier": 0.06581876788550456,
+          "true_positive": 10,
+          "false_positive": 4,
+          "false_negative": 27,
+          "true_negative": 293,
+          "sensitivity": 0.2702702702702703,
+          "specificity": 0.9865319865319865
+        },
+        "random_forest": {
+          "auroc": 0.8536718536718537,
+          "average_precision": 0.520400026048323,
+          "brier": 0.07925462512335893,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 37,
+          "true_negative": 297,
+          "sensitivity": 0.0,
+          "specificity": 1.0
+        }
+      },
+      "calibration_bins": {
+        "egfr_only": [
+          {
+            "patients": 67,
+            "mean_score": 0.06487838746965581,
+            "observed_positive_rate": 0.014925373134328358
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.08106503306491493,
+            "observed_positive_rate": 0.029850746268656716
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.09721220968720916,
+            "observed_positive_rate": 0.08955223880597014
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.11879823051845091,
+            "observed_positive_rate": 0.14925373134328357
+          },
+          {
+            "patients": 66,
+            "mean_score": 0.19686409765580168,
+            "observed_positive_rate": 0.2727272727272727
+          }
+        ],
+        "pca_logistic": [
+          {
+            "patients": 67,
+            "mean_score": 0.009872453729368503,
+            "observed_positive_rate": 0.029850746268656716
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.02802347649156717,
+            "observed_positive_rate": 0.029850746268656716
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.058487888854171305,
+            "observed_positive_rate": 0.05970149253731343
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.12388124399279092,
+            "observed_positive_rate": 0.08955223880597014
+          },
+          {
+            "patients": 66,
+            "mean_score": 0.30996984865855337,
+            "observed_positive_rate": 0.3484848484848485
+          }
+        ],
+        "elastic_net": [
+          {
+            "patients": 67,
+            "mean_score": 0.015626063130843724,
+            "observed_positive_rate": 0.014925373134328358
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.031239461206802824,
+            "observed_positive_rate": 0.029850746268656716
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.0484380783185202,
+            "observed_positive_rate": 0.014925373134328358
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.09721158451116245,
+            "observed_positive_rate": 0.05970149253731343
+          },
+          {
+            "patients": 66,
+            "mean_score": 0.3583864443561211,
+            "observed_positive_rate": 0.4393939393939394
+          }
+        ],
+        "random_forest": [
+          {
+            "patients": 67,
+            "mean_score": 0.03853907716790751,
+            "observed_positive_rate": 0.014925373134328358
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.06278058827202745,
+            "observed_positive_rate": 0.029850746268656716
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.0893080545549459,
+            "observed_positive_rate": 0.029850746268656716
+          },
+          {
+            "patients": 67,
+            "mean_score": 0.13060915757691466,
+            "observed_positive_rate": 0.07462686567164178
+          },
+          {
+            "patients": 66,
+            "mean_score": 0.25815426347820347,
+            "observed_positive_rate": 0.4090909090909091
+          }
+        ]
+      }
+    },
+    "japan": {
+      "patients": 226,
+      "positive": 127,
+      "prevalence": 0.5619469026548672,
+      "metrics_at_0_5": {
+        "prevalence": {
+          "auroc": 0.5,
+          "average_precision": 0.5619469026548672,
+          "brier": 0.4497155601361528,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 127,
+          "true_negative": 99,
+          "sensitivity": 0.0,
+          "specificity": 1.0
+        },
+        "egfr_only": {
+          "auroc": 0.7885548397359421,
+          "average_precision": 0.7885093811029973,
+          "brier": 0.20408318694642502,
+          "true_positive": 90,
+          "false_positive": 25,
+          "false_negative": 37,
+          "true_negative": 74,
+          "sensitivity": 0.7086614173228346,
+          "specificity": 0.7474747474747475
+        },
+        "pca_logistic": {
+          "auroc": 0.7976616559293725,
+          "average_precision": 0.8148349999508161,
+          "brier": 0.3768614919551741,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 127,
+          "true_negative": 99,
+          "sensitivity": 0.0,
+          "specificity": 1.0
+        },
+        "elastic_net": {
+          "auroc": 0.8174659985683609,
+          "average_precision": 0.8348290745575291,
+          "brier": 0.35371166634770945,
+          "true_positive": 36,
+          "false_positive": 3,
+          "false_negative": 91,
+          "true_negative": 96,
+          "sensitivity": 0.28346456692913385,
+          "specificity": 0.9696969696969697
+        },
+        "random_forest": {
+          "auroc": 0.8175455340809671,
+          "average_precision": 0.8360824188958804,
+          "brier": 0.35454371114204486,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 127,
+          "true_negative": 99,
+          "sensitivity": 0.0,
+          "specificity": 1.0
+        }
+      },
+      "calibration_bins": {
+        "egfr_only": [
+          {
+            "patients": 46,
+            "mean_score": 0.2693765992555626,
+            "observed_positive_rate": 0.10869565217391304
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.40405439180312575,
+            "observed_positive_rate": 0.4222222222222222
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.49757478484204903,
+            "observed_positive_rate": 0.7111111111111111
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.5588911946639031,
+            "observed_positive_rate": 0.7777777777777778
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.6390065715112588,
+            "observed_positive_rate": 0.8
+          }
+        ],
+        "pca_logistic": [
+          {
+            "patients": 46,
+            "mean_score": 0.019986822231850273,
+            "observed_positive_rate": 0.15217391304347827
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.07257656514557642,
+            "observed_positive_rate": 0.4
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.13508433803338735,
+            "observed_positive_rate": 0.5777777777777777
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.20492666615386435,
+            "observed_positive_rate": 0.8444444444444444
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.3128718942018744,
+            "observed_positive_rate": 0.8444444444444444
+          }
+        ],
+        "elastic_net": [
+          {
+            "patients": 46,
+            "mean_score": 0.0027778103759436763,
+            "observed_positive_rate": 0.15217391304347827
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.01267634733834333,
+            "observed_positive_rate": 0.35555555555555557
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.04298566181567924,
+            "observed_positive_rate": 0.6888888888888889
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.178910204847107,
+            "observed_positive_rate": 0.6888888888888889
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.6706236330547003,
+            "observed_positive_rate": 0.9333333333333333
+          }
+        ],
+        "random_forest": [
+          {
+            "patients": 46,
+            "mean_score": 0.07233479174716813,
+            "observed_positive_rate": 0.17391304347826086
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.12012907080950903,
+            "observed_positive_rate": 0.3333333333333333
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.1758759420569777,
+            "observed_positive_rate": 0.6666666666666666
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.22756156670578725,
+            "observed_positive_rate": 0.7555555555555555
+          },
+          {
+            "patients": 45,
+            "mean_score": 0.3068146466422984,
+            "observed_positive_rate": 0.8888888888888888
+          }
+        ]
+      }
+    }
+  },
+  "sources": {
+    "GSE72094_series_matrix.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE72nnn/GSE72094/matrix/GSE72094_series_matrix.txt.gz",
+      "sha256": "eef6a9704418b745f006f88131a3c041da3dc57d14709fa76812d8cd42b91591"
+    },
+    "GPL15048_probes.tsv": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL15nnn/GPL15048/soft/GPL15048_family.soft.gz",
+      "sha256": "c7c2d140469a8a7963484c9c30d870cccf31189b5410ed8c888d5b5ffe70519a"
+    },
+    "GSE31210_series_matrix.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE31nnn/GSE31210/matrix/GSE31210_series_matrix.txt.gz",
+      "sha256": "6d74024711fcb64ce6a6db3565682045e140b60ecdc8c214302e25b8f92847fb"
+    },
+    "GPL570.annot.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+    }
+  }
+}

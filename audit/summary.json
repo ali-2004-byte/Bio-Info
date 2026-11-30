@@ -1,0 +1,24 @@
+{
+  "project_cases": 585,
+  "primary_stage_iii_cases": 85,
+  "pretreatment_stage_iii_cases": 83,
+  "pretreatment_resected_stage_iii_cases": 82,
+  "matched_rna_and_dna": 80,
+  "exon_19_deletion": 6,
+  "L858R": 3,
+  "other_or_uncertain": 7,
+  "no_reported_variant_adequacy_unknown": 64,
+  "verified_negatives": 0,
+  "matched_stage_counts": {
+    "Stage IIIA": 70,
+    "Stage IIIB": 10
+  },
+  "matched_staging_editions": {
+    "6th": 41,
+    "5th": 6,
+    "7th": 25,
+    "missing": 6,
+    "4th": 2
+  },
+  "matched_tissue_source_sites": 21
+}
